@@ -1,0 +1,16 @@
+{
+    "title": "Sword (Left Arm)",
+    "description": "Small sword prop for left arm",
+    "stitches": [
+        {
+            "step": "Ch 6"
+        },
+        {
+            "step": "Row 1: sc across"
+        },
+        {
+            "step": "Finish and stiffen as needed"
+        }
+    ],
+    "notes": "This is a decorative sword — adjust length by adding rows."
+}

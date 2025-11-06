@@ -1,0 +1,16 @@
+{
+    "title": "Low Boots",
+    "description": "Boots hitting at lower leg",
+    "stitches": [
+        {
+            "step": "Ch 10"
+        },
+        {
+            "step": "Round 1: sc around"
+        },
+        {
+            "step": "Rounds 2-10: sc around"
+        }
+    ],
+    "notes": "Optional ribbing at cuff."
+}

@@ -1,0 +1,16 @@
+{
+    "title": "Cloak",
+    "description": "Simple cloak torso",
+    "stitches": [
+        {
+            "step": "Ch 30"
+        },
+        {
+            "step": "Row 1: sc across"
+        },
+        {
+            "step": "Row 2-20: repeat Row 1"
+        }
+    ],
+    "notes": "Make length as desired."
+}
