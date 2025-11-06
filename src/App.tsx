@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import './App.css';
+import Categories from './components/Categories';
 
 type CharacterOption = {
   label: string;
@@ -118,38 +119,7 @@ export function App() {
           ))}
         </div>
       </div>
-      <div className="categories">
-        {categories.map(category => (
-          <div key={category.name} className="category">
-            <h2>{category.name}</h2>
-            <div className="options">
-              {category.options.map(option => {
-                const isSelected = selectedOptions[category.name] === option.value;
-                const classes = `option-text ${isSelected ? 'selected' : ''} ${option.enabled ? 'enabled' : 'disabled'}`;
-                return (
-                  <div
-                    key={option.value}
-                    className={classes}
-                    role="button"
-                    tabIndex={option.enabled ? 0 : -1}
-                    onClick={() => option.enabled && handleOptionSelect(category.name, option.value)}
-                    onKeyDown={(e) => {
-                      if (!option.enabled) return;
-                      if (e.key === 'Enter' || e.key === ' ') {
-                        e.preventDefault();
-                        handleOptionSelect(category.name, option.value);
-                      }
-                    }}
-                    title={option.enabled ? undefined : 'Pattern not yet available'}
-                  >
-                    {option.label}
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-        ))}
-      </div>
+      <Categories categories={categories} selectedOptions={selectedOptions} onSelect={handleOptionSelect} />
       <div className="generate-section">
         <button
           className="generate-button"
