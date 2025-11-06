@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import './App.css';
 import Categories from './components/Categories';
 import CrochetPattern from './components/CrochetPattern';
@@ -98,6 +98,63 @@ export function App() {
       // ignore history failures
     }
   };
+
+  // Helpers to serialize/parse selections to/from query string
+  const serializeSelections = (selections: Record<string, string>) => {
+    const params = new URLSearchParams();
+    Object.entries(selections).forEach(([k, v]) => {
+      if (v) params.set(k, v);
+    });
+    return params.toString();
+  };
+
+  const parseSelections = (search: string) => {
+    const params = new URLSearchParams(search);
+    const out: Record<string, string> = {};
+    for (const [k, v] of params.entries()) {
+      out[k] = v;
+    }
+    return out;
+  };
+
+  // On mount, restore selections and view from the URL if present. Also handle back/forward.
+  useEffect(() => {
+    const applyFromUrl = () => {
+      const fromQuery = parseSelections(window.location.search);
+      const validated: Record<string, string> = {};
+      Object.entries(fromQuery).forEach(([catName, val]) => {
+        const cat = categories.find(c => c.name === catName);
+        if (!cat) return;
+        const option = cat.options.find(o => o.value === val);
+        if (!option) return;
+        validated[catName] = val;
+      });
+
+      // Only update state if something actually changed to avoid re-render loops
+      setSelectedOptions(prev => {
+        const prevKeys = Object.keys(prev);
+        const validKeys = Object.keys(validated);
+        if (prevKeys.length === validKeys.length && prevKeys.every(k => prev[k] === validated[k])) {
+          return prev; // no change
+        }
+        return validated;
+      });
+
+      const desiredView = window.location.pathname.startsWith('/pattern') ? 'pattern' : 'builder';
+      setView(prev => (prev === desiredView ? prev : desiredView));
+    };
+
+    applyFromUrl();
+
+    const onPop = () => {
+      applyFromUrl();
+    };
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+    // categories is intentionally omitted: categories are static in this app and
+    // including it here caused the effect to re-run on every render (categories recreated),
+    // which led to update loops. Using an empty dependency array is fine for static data.
+  }, []);
 
   return (
     <div className="character-creator">
