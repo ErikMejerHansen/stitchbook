@@ -240,3 +240,47 @@ button.enabled {
   transform: translateY(0);
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
 }
+
+/* Crochet Pattern page styles */
+.pattern-preview {
+  max-width: 900px;
+}
+
+.pattern-section {
+  margin-bottom: 1rem;
+}
+
+.pattern-heading {
+  margin: 0 0 0.5rem 0;
+  color: #d45d1c;
+}
+
+.pattern-content {
+  margin-bottom: 0.5rem;
+}
+
+.pattern-title {
+  font-weight: 700;
+}
+
+.pattern-description {
+  color: #666;
+}
+
+.pattern-steps {
+  margin-top: 0.5rem;
+}
+
+.pattern-step {
+  margin-bottom: 0.375rem;
+}
+
+.pattern-notes {
+  margin-top: 0.5rem;
+  color: #666;
+}
+
+.pattern-actions {
+  text-align: center;
+  margin-top: 1.25rem;
+}

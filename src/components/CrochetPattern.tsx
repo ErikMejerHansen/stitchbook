@@ -25,35 +25,33 @@ export default function CrochetPattern({ categories, selectedOptions, onBack }: 
                 <h1>Crochet Pattern</h1>
             </header>
 
-            <div className="preview" style={{ maxWidth: 900 }}>
+            <div className="preview pattern-preview">
                 {sections.map((s) => (
-                    <section key={s.category} style={{ marginBottom: 16 }}>
-                        <h3 style={{ margin: '0 0 8px 0', color: '#d45d1c' }}>{s.category}</h3>
+                    <section key={s.category} className="pattern-section">
+                        <h3 className="pattern-heading">{s.category}</h3>
                         {!s.value ? (
                             <div className="preview-empty">No selection</div>
                         ) : !s.pattern ? (
                             <div className="preview-empty">Pattern not available for '{s.value}'</div>
                         ) : (
-                            <div>
-                                <div style={{ fontWeight: 700 }}>{s.pattern.title}</div>
-                                {s.pattern.description && <div style={{ color: '#666' }}>{s.pattern.description}</div>}
+                            <div className="pattern-content">
+                                <div className="pattern-title">{s.pattern.title}</div>
+                                {s.pattern.description && <div className="pattern-description">{s.pattern.description}</div>}
                                 {s.pattern.stitches && s.pattern.stitches.length > 0 && (
-                                    <ol style={{ marginTop: 8 }}>
+                                    <ol className="pattern-steps">
                                         {s.pattern.stitches.map((st, i) => (
-                                            <li key={i} style={{ marginBottom: 6 }}>{st.step}</li>
+                                            <li key={i} className="pattern-step">{st.step}</li>
                                         ))}
                                     </ol>
                                 )}
-                                {s.pattern.notes && <div style={{ marginTop: 8, color: '#666' }}><strong>Notes:</strong> {s.pattern.notes}</div>}
+                                {s.pattern.notes && <div className="pattern-notes"><strong>Notes:</strong> {s.pattern.notes}</div>}
                             </div>
                         )}
                     </section>
                 ))}
-
-                {/* combined plain-text view removed */}
             </div>
 
-            <div style={{ textAlign: 'center', marginTop: 20 }}>
+            <div className="pattern-actions">
                 <button onClick={onBack} className="generate-button">Back to Builder</button>
             </div>
         </div>
