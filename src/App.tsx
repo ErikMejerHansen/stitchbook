@@ -80,7 +80,9 @@ export function App() {
 
   return (
     <div className="character-creator">
-      <h1>Stitchwalker</h1>
+      <header className="app-header">
+        <h1>The Adventurer's Stitchbook</h1>
+      </header>
       <div className="categories">
         {categories.map(category => (
           <div key={category.name} className="category">
