@@ -1,15 +1,5 @@
 import React from 'react';
-
-type CharacterOption = {
-    label: string;
-    value: string;
-    enabled?: boolean;
-};
-
-type Category = {
-    name: string;
-    options: CharacterOption[];
-};
+import { Category } from '../types';
 
 type Props = {
     categories: Category[];

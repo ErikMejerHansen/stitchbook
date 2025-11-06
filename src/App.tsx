@@ -1,17 +1,7 @@
 import { useState } from 'react';
 import './App.css';
 import Categories from './components/Categories';
-
-type CharacterOption = {
-  label: string;
-  value: string;
-  enabled?: boolean;  // Optional to maintain compatibility, defaults to false
-};
-
-type Category = {
-  name: string;
-  options: CharacterOption[];
-};
+import { Category } from './types';
 
 export function App() {
   const [selectedOptions, setSelectedOptions] = useState<Record<string, string>>({});
