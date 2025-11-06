@@ -120,6 +120,50 @@ button.enabled {
   border: 1px solid #d45d1c;
 }
 
+.preview {
+  margin: 0 auto 3rem;
+  padding: 2rem;
+  background: #fdf6e9;
+  border: 2px solid #d45d1c;
+  border-radius: 8px;
+  max-width: 600px;
+}
+
+.preview h2 {
+  color: #d45d1c;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.preview-content {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
+  align-items: center;
+}
+
+.preview-item {
+  display: contents;
+}
+
+.preview-label {
+  color: #666;
+  text-align: right;
+  padding-right: 1rem;
+  border-right: 2px solid #d45d1c;
+}
+
+.preview-value {
+  color: #d45d1c;
+  font-weight: bold;
+}
+
+.preview-empty {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+}
+
 .generate-section {
   margin-top: 3rem;
   text-align: center;

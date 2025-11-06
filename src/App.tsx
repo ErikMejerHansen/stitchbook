@@ -46,17 +46,21 @@ export function App() {
       name: 'Left Arm',
       options: [
         { label: 'Sword', value: 'sword', enabled: true },
-        { label: 'Shield', value: 'shield' },
+        { label: 'Shield', value: 'shield', enabled: true },
         { label: 'Empty', value: 'empty', enabled: true },
         { label: 'Staff', value: 'staff' },
+        { label: 'Axe', value: 'axe' },
+        { label: 'Bow', value: 'bow' },
       ],
     },
     {
       name: 'Right Arm',
       options: [
         { label: 'Sword', value: 'sword', enabled: true },
-        { label: 'Axe', value: 'axe' },
+        { label: 'Shield', value: 'shield', enabled: true },
         { label: 'Empty', value: 'empty', enabled: true },
+        { label: 'Staff', value: 'staff' },
+        { label: 'Axe', value: 'axe' },
         { label: 'Bow', value: 'bow' },
       ],
     },
@@ -99,6 +103,21 @@ export function App() {
       <header className="app-header">
         <h1>The Adventurer's Stitchbook</h1>
       </header>
+      <div className="preview">
+        <h2>Character Preview</h2>
+        <div className="preview-content">
+          {categories.map(category => (
+            <div key={category.name} className="preview-item">
+              <div className="preview-label">{category.name}</div>
+              <div className="preview-value">
+                {selectedOptions[category.name]
+                  ? category.options.find(opt => opt.value === selectedOptions[category.name])?.label
+                  : '—'}
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
       <div className="categories">
         {categories.map(category => (
           <div key={category.name} className="category">
@@ -121,9 +140,6 @@ export function App() {
             </div>
           </div>
         ))}
-      </div>
-      <div className="preview">
-        {/* Preview will go here */}
       </div>
       <div className="generate-section">
         <button
