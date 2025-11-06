@@ -87,6 +87,55 @@ body {
   gap: 0.5rem;
 }
 
+/* selectable text option styles */
+.option-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.2rem 0.2rem;
+  cursor: pointer;
+  color: #333;
+  transition: color 0.15s ease, background 0.15s ease;
+  user-select: none;
+}
+
+.option-text::before {
+  content: '';
+  width: 1.2rem;
+  height: 1.2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  margin-right: 0.25rem;
+  background: transparent;
+  color: white;
+  font-size: 0.85rem;
+  line-height: 1;
+  visibility: hidden;
+}
+
+.option-text.enabled:hover {
+  color: #d45d1c;
+}
+
+.option-text.selected {
+  color: #d45d1c;
+  font-weight: 700;
+}
+
+.option-text.selected::before {
+  content: '✓';
+  background: #d45d1c;
+  visibility: visible;
+}
+
+.option-text.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  color: #999;
+}
+
 button {
   background: #fff;
   border: 1px solid #d45d1c;
