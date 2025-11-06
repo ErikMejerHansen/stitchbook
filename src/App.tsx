@@ -4,6 +4,7 @@ import './App.css';
 type CharacterOption = {
   label: string;
   value: string;
+  enabled?: boolean;  // Optional to maintain compatibility, defaults to false
 };
 
 type Category = {
@@ -18,7 +19,7 @@ export function App() {
     {
       name: 'Race',
       options: [
-        { label: 'Human', value: 'human' },
+        { label: 'Human', value: 'human', enabled: true },
         { label: 'Elf', value: 'elf' },
         { label: 'Halfling', value: 'halfling' },
         { label: 'Dwarf', value: 'dwarf' },
@@ -27,7 +28,7 @@ export function App() {
     {
       name: 'Torso',
       options: [
-        { label: 'Cloak', value: 'cloak' },
+        { label: 'Cloak', value: 'cloak', enabled: true },
         { label: 'Plate', value: 'plate' },
         { label: 'Mail', value: 'mail' },
       ],
@@ -35,7 +36,7 @@ export function App() {
     {
       name: 'Legs',
       options: [
-        { label: 'Low Boots', value: 'low_boots' },
+        { label: 'Low Boots', value: 'low_boots', enabled: true },
         { label: 'High Boots', value: 'high_boots' },
         { label: 'Mail', value: 'mail' },
         { label: 'Bare Feet', value: 'bare_feet' },
@@ -44,18 +45,18 @@ export function App() {
     {
       name: 'Left Arm',
       options: [
-        { label: 'Sword', value: 'sword' },
+        { label: 'Sword', value: 'sword', enabled: true },
         { label: 'Shield', value: 'shield' },
-        { label: 'Empty', value: 'empty' },
+        { label: 'Empty', value: 'empty', enabled: true },
         { label: 'Staff', value: 'staff' },
       ],
     },
     {
       name: 'Right Arm',
       options: [
-        { label: 'Sword', value: 'sword' },
+        { label: 'Sword', value: 'sword', enabled: true },
         { label: 'Axe', value: 'axe' },
-        { label: 'Empty', value: 'empty' },
+        { label: 'Empty', value: 'empty', enabled: true },
         { label: 'Bow', value: 'bow' },
       ],
     },
@@ -66,7 +67,7 @@ export function App() {
         { label: 'Necklace', value: 'necklace' },
         { label: 'Cape', value: 'cape' },
         { label: 'Backpack', value: 'backpack' },
-        { label: 'None', value: 'none' },
+        { label: 'None', value: 'none', enabled: true },
       ],
     },
   ];
@@ -76,6 +77,21 @@ export function App() {
       ...prev,
       [category]: value
     }));
+  };
+
+  const handleGeneratePattern = () => {
+    // Check if all categories have been selected
+    const missingSelections = categories
+      .filter(category => !selectedOptions[category.name])
+      .map(category => category.name);
+
+    if (missingSelections.length > 0) {
+      alert(`Please select options for: ${missingSelections.join(', ')}`);
+      return;
+    }
+
+    // TODO: Implement pattern generation logic
+    console.log('Generating pattern with selections:', selectedOptions);
   };
 
   return (
@@ -91,8 +107,13 @@ export function App() {
               {category.options.map(option => (
                 <button
                   key={option.value}
-                  className={selectedOptions[category.name] === option.value ? 'selected' : ''}
-                  onClick={() => handleOptionSelect(category.name, option.value)}
+                  className={`
+                    ${selectedOptions[category.name] === option.value ? 'selected' : ''}
+                    ${option.enabled ? 'enabled' : 'disabled'}
+                  `}
+                  onClick={() => option.enabled && handleOptionSelect(category.name, option.value)}
+                  disabled={!option.enabled}
+                  title={option.enabled ? undefined : 'Pattern not yet available'}
                 >
                   {option.label}
                 </button>
@@ -103,6 +124,14 @@ export function App() {
       </div>
       <div className="preview">
         {/* Preview will go here */}
+      </div>
+      <div className="generate-section">
+        <button
+          className="generate-button"
+          onClick={handleGeneratePattern}
+        >
+          Generate Pattern
+        </button>
       </div>
     </div>
   );
