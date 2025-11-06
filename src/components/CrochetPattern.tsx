@@ -17,18 +17,7 @@ export default function CrochetPattern({ categories, selectedOptions, onBack }: 
         return { category: cat.name, value: sel, pattern: p };
     });
 
-    // helper to produce plain-text combined pattern for download or sharing
-    const combinedText = sections.map(s => {
-        if (!s.value) return `${s.category}: (none)`;
-        if (!s.pattern) return `${s.category}: ${s.value} (pattern not available)`;
-        const parts = [s.pattern.title || s.value, s.pattern.description || ''];
-        if (s.pattern.stitches && s.pattern.stitches.length) {
-            parts.push('');
-            s.pattern.stitches.forEach((st, idx) => parts.push(`${idx + 1}. ${st.step}`));
-        }
-        if (s.pattern.notes) parts.push('', `Notes: ${s.pattern.notes}`);
-        return parts.join('\n');
-    }).join('\n\n----\n\n');
+    // (combined plain-text pattern removed)
 
     return (
         <div className="crochet-pattern">
@@ -61,10 +50,7 @@ export default function CrochetPattern({ categories, selectedOptions, onBack }: 
                     </section>
                 ))}
 
-                <div style={{ marginTop: 12 }}>
-                    <h3 style={{ marginBottom: 8 }}>Combined Pattern (plain text)</h3>
-                    <pre style={{ whiteSpace: 'pre-wrap', fontFamily: 'monospace', maxHeight: 280, overflow: 'auto' }}>{combinedText}</pre>
-                </div>
+                {/* combined plain-text view removed */}
             </div>
 
             <div style={{ textAlign: 'center', marginTop: 20 }}>
