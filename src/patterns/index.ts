@@ -7,6 +7,9 @@ import accessories_none from './accessories/none.json';
 import hair_bald from './hair/bald.json';
 import hair_short from './hair/short.json';
 import hair_long from './hair/long.json';
+import facial_hair_none from './facial_hair/none.json';
+import facial_hair_full_beard from './facial_hair/full_beard.json';
+import facial_hair_mustache from './facial_hair/mustache.json';
 
 export type Pattern = {
     title: string;
@@ -25,6 +28,9 @@ const PATTERNS: Record<string, Pattern> = {
     'hair/bald': hair_bald as any,
     'hair/short': hair_short as any,
     'hair/long': hair_long as any,
+    'facial_hair/none': facial_hair_none as any,
+    'facial_hair/full_beard': facial_hair_full_beard as any,
+    'facial_hair/mustache': facial_hair_mustache as any,
 };
 
 export function getPattern(category: string, value: string): Pattern | null {

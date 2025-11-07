@@ -27,6 +27,14 @@ export function App() {
       ],
     },
     {
+      name: 'Facial Hair',
+      options: [
+        { label: 'None', value: 'none', enabled: true },
+        { label: 'Full Beard', value: 'full_beard' },
+        { label: 'Mustache', value: 'mustache' },
+      ],
+    },
+    {
       name: 'Torso',
       options: [
         { label: 'Cloak', value: 'cloak', enabled: true },
