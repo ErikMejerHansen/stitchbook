@@ -75,12 +75,14 @@ body {
   /* thicker black border for a stronger, crisper look */
   border: 3px solid #000;
   border-radius: 6px;
-  padding: 1rem;
+  /* reduce top padding so the headline sits closer to the box top */
+  padding: 0.5rem 1rem;
 }
 
 .category h2 {
   color: #d45d1c;
-  margin-bottom: 1rem;
+  /* remove default top margin and reduce bottom margin to tighten spacing */
+  margin: 0 0 0.5rem 0;
   font-size: 1.5rem;
 }
 
@@ -95,7 +97,11 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.2rem 0.2rem;
+  /* keep internal padding small; the decorative bullet is absolutely positioned
+     so it doesn't push the label text to the right. This lets label text
+     align with the category heading. */
+  padding: 0.15rem 0.2rem;
+  position: relative;
   cursor: pointer;
   color: #333;
   transition: color 0.15s ease, background 0.15s ease;
@@ -110,12 +116,17 @@ body {
   align-items: center;
   justify-content: center;
   border-radius: 50%;
-  margin-right: 0.25rem;
   background: transparent;
   color: white;
   font-size: 0.85rem;
   line-height: 1;
   visibility: hidden;
+  /* position the marker to the left of the option text without affecting
+     the natural flow. This keeps option labels aligned with the category title. */
+  position: absolute;
+  left: -1.45rem; /* width (1.2rem) + visual gap (0.25rem) */
+  top: 50%;
+  transform: translateY(-50%);
 }
 
 .option-text.enabled:hover {
