@@ -259,6 +259,13 @@ button.enabled {
 }
 
 .preview-content {
+  display: flex;
+  gap: 2rem;
+  align-items: stretch;
+}
+
+.preview-selections {
+  flex: 1;
   display: grid;
   grid-template-columns: auto 1fr;
   gap: 1rem;
@@ -273,12 +280,27 @@ button.enabled {
   color: #666;
   text-align: right;
   padding-right: 1rem;
-  border-right: 2px solid rgb(183, 82, 45);
 }
 
 .preview-value {
   color: rgb(183, 82, 45);
   font-weight: bold;
+}
+
+.preview-divider {
+  width: 2px;
+  background: rgba(183, 82, 45, 0.3);
+  align-self: stretch;
+}
+
+.preview-graphic {
+  flex: 1;
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+  font-style: italic;
 }
 
 .preview-empty {

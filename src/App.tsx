@@ -182,16 +182,20 @@ export function App() {
           <div className="preview">
             <h2>Character Preview</h2>
             <div className="preview-content">
-              {categories.map(category => (
-                <div key={category.name} className="preview-item">
-                  <div className="preview-label">{category.name}</div>
-                  <div className="preview-value">
-                    {selectedOptions[category.name]
-                      ? category.options.find(opt => opt.value === selectedOptions[category.name])?.label
-                      : '—'}
+              <div className="preview-selections">
+                {categories.map(category => (
+                  <div key={category.name} className="preview-item">
+                    <div className="preview-label">{category.name}</div>
+                    <div className="preview-value">
+                      {selectedOptions[category.name]
+                        ? category.options.find(opt => opt.value === selectedOptions[category.name])?.label
+                        : '—'}
+                    </div>
                   </div>
-                </div>
-              ))}
+                ))}
+              </div>
+              <div className="preview-divider"></div>
+              <div className="preview-graphic">Character graphic will appear here</div>
             </div>
           </div>
           <Categories categories={categories} selectedOptions={selectedOptions} onSelect={handleOptionSelect} />
