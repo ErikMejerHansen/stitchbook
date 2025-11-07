@@ -4,6 +4,9 @@ import legs_low_boots from './legs/low_boots.json';
 import left_arm_sword from './left_arm/sword.json';
 import right_arm_sword from './right_arm/sword.json';
 import accessories_none from './accessories/none.json';
+import hair_bald from './hair/bald.json';
+import hair_short from './hair/short.json';
+import hair_long from './hair/long.json';
 
 export type Pattern = {
     title: string;
@@ -19,6 +22,9 @@ const PATTERNS: Record<string, Pattern> = {
     'left_arm/sword': left_arm_sword as any,
     'right_arm/sword': right_arm_sword as any,
     'accessories/none': accessories_none as any,
+    'hair/bald': hair_bald as any,
+    'hair/short': hair_short as any,
+    'hair/long': hair_long as any,
 };
 
 export function getPattern(category: string, value: string): Pattern | null {

@@ -19,6 +19,14 @@ export function App() {
       ],
     },
     {
+      name: 'Hair',
+      options: [
+        { label: 'Bald', value: 'bald', enabled: true },
+        { label: 'Short', value: 'short' },
+        { label: 'Long', value: 'long' },
+      ],
+    },
+    {
       name: 'Torso',
       options: [
         { label: 'Cloak', value: 'cloak', enabled: true },
