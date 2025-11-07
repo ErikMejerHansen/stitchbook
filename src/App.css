@@ -143,7 +143,8 @@ body {
   position: relative;
   cursor: pointer;
   color: #333;
-  transition: color 0.15s ease, background 0.15s ease;
+  /* smooth color transition when hovering/selecting */
+  transition: color 160ms ease, background 160ms ease;
   user-select: none;
 }
 
@@ -184,6 +185,13 @@ body {
   text-decoration-color: rgb(183, 82, 45);
   text-decoration-thickness: 2px;
   text-underline-offset: 3px;
+}
+
+/* animate the text color and underline subtly */
+.option-label {
+  display: inline-block;
+  /* enables smoother underline offset animation */
+  transition: color 160ms ease, text-decoration-color 160ms ease, text-underline-offset 160ms ease;
 }
 
 /* hide the old pseudo-element marker entirely to avoid overlap with borders */
