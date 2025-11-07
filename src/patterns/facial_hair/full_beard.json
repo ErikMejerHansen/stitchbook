@@ -2,16 +2,36 @@
     "title": "Full Beard",
     "description": "A full, flowing beard pattern",
     "stitches": [
-        {"step": "Continue from the head pattern"},
-        {"step": "Change to beard-colored yarn"},
-        {"step": "Row 1: sc 15 for upper beard line (15)"},
-        {"step": "Row 2: *sc 2, 2 sc in next st* repeat around (20)"},
-        {"step": "Row 3: sc in each st (20)"},
-        {"step": "Row 4: *sc, ch 1, skip 1* across (10 sc, 10 spaces)"},
-        {"step": "Row 5: sc in each st and chain space (20)"},
-        {"step": "Row 6: *sc, ch 2* across for longer beard strands"},
-        {"step": "Row 7: sc in each st and chain space (20)"},
-        {"step": "Fasten off and weave in ends"}
+        {
+            "step": "Continue from the head pattern"
+        },
+        {
+            "step": "Change to beard-colored yarn"
+        },
+        {
+            "step": "Row 1: sc 15 for upper beard line (15)"
+        },
+        {
+            "step": "Row 2: *sc 2, 2 sc in next st* repeat around (20)"
+        },
+        {
+            "step": "Row 3: sc in each st (20)"
+        },
+        {
+            "step": "Row 4: *sc, ch 1, skip 1* across (10 sc, 10 spaces)"
+        },
+        {
+            "step": "Row 5: sc in each st and chain space (20)"
+        },
+        {
+            "step": "Row 6: *sc, ch 2* across for longer beard strands"
+        },
+        {
+            "step": "Row 7: sc in each st and chain space (20)"
+        },
+        {
+            "step": "Fasten off and weave in ends"
+        }
     ],
     "notes": "Use textured or fuzzy yarn for a more realistic beard look. Work in darker shade than hair for contrast."
 }

@@ -2,12 +2,24 @@
     "title": "Mustache",
     "description": "A distinguished mustache pattern",
     "stitches": [
-        {"step": "Continue from the head pattern"},
-        {"step": "Change to facial hair colored yarn"},
-        {"step": "Row 1: sc 8 for mustache base (8)"},
-        {"step": "Row 2: *sc, ch 1, skip next st* across (4 sc, 4 spaces)"},
-        {"step": "Row 3: In each chain space: (sc, ch 2, sc) for curled ends"},
-        {"step": "Fasten off and weave in ends"}
+        {
+            "step": "Continue from the head pattern"
+        },
+        {
+            "step": "Change to facial hair colored yarn"
+        },
+        {
+            "step": "Row 1: sc 8 for mustache base (8)"
+        },
+        {
+            "step": "Row 2: *sc, ch 1, skip next st* across (4 sc, 4 spaces)"
+        },
+        {
+            "step": "Row 3: In each chain space: (sc, ch 2, sc) for curled ends"
+        },
+        {
+            "step": "Fasten off and weave in ends"
+        }
     ],
     "notes": "Position the mustache just below the nose area. For a more elaborate mustache, add extra chains in Row 3 for longer curled ends."
 }

@@ -47,7 +47,8 @@ body {
   text-align: center;
   margin-bottom: 3rem;
   padding: 1rem;
-  border-bottom: 3px double #d45d1c;
+  /* thicker black double rule for a stronger separation */
+  border-bottom: 4px double #000;
 }
 
 .app-header h1 {
@@ -65,13 +66,15 @@ body {
 .categories {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 2rem;
+  /* remove free space between category boxes */
+  gap: 0;
 }
 
 .category {
   background: #fdf6e9;
-  border: 2px solid #d45d1c;
-  border-radius: 8px;
+  /* thicker black border for a stronger, crisper look */
+  border: 3px solid #000;
+  border-radius: 6px;
   padding: 1rem;
 }
 
@@ -173,8 +176,9 @@ button.enabled {
   margin: 0 auto 3rem;
   padding: 2rem;
   background: #fdf6e9;
-  border: 2px solid #d45d1c;
-  border-radius: 8px;
+  /* match the thicker black border used for category boxes */
+  border: 3px solid #000;
+  border-radius: 6px;
   max-width: 600px;
 }
 
