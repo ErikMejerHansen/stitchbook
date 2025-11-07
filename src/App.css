@@ -301,6 +301,16 @@ button.enabled {
   max-width: 900px;
 }
 
+/* The pattern reading area should use a readable, neutral font family
+   and comfortable line-height. Override the decorative theme font here so
+   long pattern text is easy to read. */
+.crochet-pattern {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  line-height: 1.45;
+  font-size: 1rem;
+  color: #222;
+}
+
 .pattern-section {
   margin-bottom: 1rem;
 }
