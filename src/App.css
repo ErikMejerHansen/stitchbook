@@ -178,10 +178,17 @@ body {
   font-weight: 700;
 }
 
-.option-text.selected::before {
-  content: '✓';
-  background: #d45d1c;
-  visibility: visible;
+/* underline only the text label (not the padding) for selected options */
+.option-text.selected .option-label {
+  text-decoration: underline;
+  text-decoration-color: #d45d1c;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+/* hide the old pseudo-element marker entirely to avoid overlap with borders */
+.option-text::before {
+  display: none;
 }
 
 .option-text.disabled {

@@ -33,7 +33,7 @@ export default function Categories({ categories, selectedOptions, onSelect }: Pr
                                     }}
                                     title={option.enabled ? undefined : 'Pattern not yet available'}
                                 >
-                                    {option.label}
+                                    <span className="option-label">{option.label}</span>
                                 </div>
                             );
                         })}
