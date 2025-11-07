@@ -2,18 +2,42 @@
     "title": "Long Hair",
     "description": "A flowing, long hairstyle pattern",
     "stitches": [
-        {"step": "Start with a magic ring"},
-        {"step": "Round 1: 6 sc in magic ring (6)"},
-        {"step": "Round 2: 2 sc in each st around (12)"},
-        {"step": "Round 3: *sc in next st, 2 sc in next st* repeat around (18)"},
-        {"step": "Round 4: *sc in next 2 sts, 2 sc in next st* repeat around (24)"},
-        {"step": "Round 5: *sc in next 3 sts, 2 sc in next st* repeat around (30)"},
-        {"step": "Round 6-10: sc in each st around (30)"},
-        {"step": "Round 11: *sc, ch 2, skip 1* repeat around (15 sc, 15 ch-2 spaces)"},
-        {"step": "Round 12-15: sc in each sc and ch-2 space around (30)"},
-        {"step": "Round 16: *sc, ch 3* repeat around"},
-        {"step": "Round 17-20: sc in each st and chain space around"},
-        {"step": "Finish off, weave in ends"}
+        {
+            "step": "Start with a magic ring"
+        },
+        {
+            "step": "Round 1: 6 sc in magic ring (6)"
+        },
+        {
+            "step": "Round 2: 2 sc in each st around (12)"
+        },
+        {
+            "step": "Round 3: *sc in next st, 2 sc in next st* repeat around (18)"
+        },
+        {
+            "step": "Round 4: *sc in next 2 sts, 2 sc in next st* repeat around (24)"
+        },
+        {
+            "step": "Round 5: *sc in next 3 sts, 2 sc in next st* repeat around (30)"
+        },
+        {
+            "step": "Round 6-10: sc in each st around (30)"
+        },
+        {
+            "step": "Round 11: *sc, ch 2, skip 1* repeat around (15 sc, 15 ch-2 spaces)"
+        },
+        {
+            "step": "Round 12-15: sc in each sc and ch-2 space around (30)"
+        },
+        {
+            "step": "Round 16: *sc, ch 3* repeat around"
+        },
+        {
+            "step": "Round 17-20: sc in each st and chain space around"
+        },
+        {
+            "step": "Finish off, weave in ends"
+        }
     ],
     "notes": "For flowing hair, use a lighter weight yarn for the hair portion (rounds 11-20). Try different chain lengths in rounds 16 for varying hair lengths."
 }
