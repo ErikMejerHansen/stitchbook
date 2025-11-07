@@ -139,12 +139,14 @@ body {
   /* keep internal padding small; the decorative bullet is absolutely positioned
      so it doesn't push the label text to the right. This lets label text
      align with the category heading. */
-  padding: 0.15rem 0.2rem;
+  padding: 0.4rem 0.6rem;
   position: relative;
   cursor: pointer;
   color: #333;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 4px;
   /* smooth color transition when hovering/selecting */
-  transition: color 160ms ease, background 160ms ease;
+  transition: color 200ms ease, background-color 200ms ease;
   user-select: none;
 }
 
@@ -172,17 +174,19 @@ body {
 
 .option-text.enabled:hover {
   color: rgb(183, 82, 45);
+  background: rgba(255, 255, 255, 0.85);
 }
 
 .option-text.selected {
-  color: rgb(183, 82, 45);
+  color: white;
+  background: rgb(183, 82, 45);
   font-weight: 700;
 }
 
 /* underline only the text label (not the padding) for selected options */
 .option-text.selected .option-label {
   text-decoration: underline;
-  text-decoration-color: rgb(183, 82, 45);
+  text-decoration-color: white;
   text-decoration-thickness: 2px;
   text-underline-offset: 3px;
 }
