@@ -13,13 +13,42 @@ html {
   font-display: swap;
 }
 
+/* Decorative heading font (bundled) */
+/* Register Cinzel Decorative family with explicit weights so the browser
+   can pick the correct variant for normal and bold text. */
+@font-face {
+  font-family: 'Cinzel Decorative';
+  src: url('./assets/CinzelDecorative-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Cinzel Decorative';
+  src: url('./assets/CinzelDecorative-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Keep Black as an optional heavy weight if present */
+@font-face {
+  font-family: 'Cinzel Decorative';
+  src: url('./assets/CinzelDecorative-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 
 /* Move the paper texture to the page background so it fills the entire viewport */
 body {
   margin: 0;
   min-height: 100vh;
-  /* Use the custom font globally (fall back to system fonts) */
-  font-family: 'Eagle Lake', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  /* Use the Cinzel Decorative regular for body text (400). If you prefer a
+     more readable body font, switch this back to Eagle Lake or similar. */
+  font-family: 'Cinzel Decorative', 'Eagle Lake', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
   /* tiled paper texture applied to the whole page */
   /* switched to the new paper image added by the user */
   background-image: url('./assets/paper_background.png');
@@ -54,13 +83,23 @@ body {
 .app-header h1 {
   color: #d45d1c;
   /* use the user-provided font with sensible fallbacks */
-  font-family: 'Eagle Lake', 'Palatino', 'Times New Roman', serif;
+  font-family: 'Cinzel Decorative', 'Eagle Lake', 'Palatino', 'Times New Roman', serif;
+  /* prefer the bold variant for headings */
+  font-weight: 700;
   font-size: 3rem;
   margin: 0;
   text-shadow: 2px 2px 0 #ffeedd;
   text-align: center;
   font-size: 2.5rem;
   margin-bottom: 2rem;
+}
+
+/* Use the bold Cinzel for section headings for visual consistency */
+.category h2,
+.preview h2,
+.pattern-heading {
+  font-family: 'Cinzel Decorative', 'Eagle Lake', serif;
+  font-weight: 700;
 }
 
 .categories {
@@ -124,7 +163,8 @@ body {
   /* position the marker to the left of the option text without affecting
      the natural flow. This keeps option labels aligned with the category title. */
   position: absolute;
-  left: -1.45rem; /* width (1.2rem) + visual gap (0.25rem) */
+  left: -1.45rem;
+  /* width (1.2rem) + visual gap (0.25rem) */
   top: 50%;
   transform: translateY(-50%);
 }
