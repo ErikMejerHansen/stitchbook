@@ -110,7 +110,7 @@ body {
 }
 
 .category {
-  background: #fdf6e9;
+  background: rgba(255, 255, 255, 0.5);
   /* thicker black border for a stronger, crisper look */
   border: 3px solid #000;
   border-radius: 6px;
