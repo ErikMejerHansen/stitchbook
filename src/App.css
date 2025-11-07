@@ -252,6 +252,35 @@ button.enabled {
   max-width: 600px;
 }
 
+.character-name-section {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.character-name-input {
+  font-family: 'Cinzel Decorative', 'Eagle Lake', serif;
+  font-weight: 700;
+  font-size: 2rem;
+  color: rgb(183, 82, 45);
+  text-align: center;
+  border: none;
+  background: transparent;
+  outline: none;
+  border-bottom: 2px solid transparent;
+  transition: border-bottom-color 200ms ease;
+  padding: 0.25rem 0.5rem;
+  width: 100%;
+  max-width: 500px;
+}
+
+.character-name-input:focus {
+  border-bottom-color: rgb(183, 82, 45);
+}
+
+.character-name-input::placeholder {
+  color: rgba(183, 82, 45, 0.5);
+}
+
 .preview h2 {
   color: rgb(183, 82, 45);
   text-align: center;

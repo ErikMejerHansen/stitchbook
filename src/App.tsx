@@ -4,9 +4,45 @@ import Categories from './components/Categories';
 import CrochetPattern from './components/CrochetPattern';
 import { Category } from './types';
 
+const CHARACTER_NAMES = [
+  "Sir Loops-a-Lot",
+  "Knitasha Fierce",
+  "Hooklyn the Rogue",
+  "Threadrick the Bold",
+  "Yarnald the Unraveled",
+  "Crochetop the Barbariknit",
+  "Needlejuice",
+  "Purlock Holmes",
+  "Thimbledore the Wise",
+  "Stitch Cassidy",
+  "Knotorious B.I.G.",
+  "Looprah Winfrey",
+  "Bobbin Fett",
+  "Knitney Spears",
+  "Crochet Guevara",
+  "Sir Tanglemore",
+  "Yarnie McYarnface",
+  "The Great Cthulhupurl",
+  "Hook Norris",
+  "Lady Knottingham",
+  "Bobbin Hood",
+  "Knitwick the Wise",
+  "Crochelius Maximus",
+  "Loop Skythreader",
+  "Stitchard the Bold",
+  "Yarn Solo",
+  "Hooklyn the Rogue",
+  "Threadora the Mighty",
+  "Sir Tanglefoot",
+  "Knotilda"
+];
+
+const getRandomName = () => CHARACTER_NAMES[Math.floor(Math.random() * CHARACTER_NAMES.length)];
+
 export function App() {
   const [selectedOptions, setSelectedOptions] = useState<Record<string, string>>({});
   const [view, setView] = useState<'builder' | 'pattern'>('builder');
+  const [characterName, setCharacterName] = useState<string>(getRandomName());
 
   const categories: Category[] = [
     {
@@ -180,7 +216,15 @@ export function App() {
             <h1>The Adventurer's Stitchbook</h1>
           </header>
           <div className="preview">
-            <h2>Character Preview</h2>
+            <div className="character-name-section">
+              <input
+                type="text"
+                className="character-name-input"
+                value={characterName}
+                onChange={(e) => setCharacterName(e.target.value)}
+                placeholder="Character Name"
+              />
+            </div>
             <div className="preview-content">
               <div className="preview-selections">
                 {categories.map(category => (
