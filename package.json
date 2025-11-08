@@ -5,7 +5,7 @@
   "source": "src/index.html",
   "scripts": {
     "start": "parcel",
-    "build": "parcel build --public-url /stitchbook/"
+    "build": "parcel build --public-url /"
   },
   "dependencies": {
     "react": "^19.1.0",
