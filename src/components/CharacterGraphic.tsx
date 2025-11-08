@@ -33,7 +33,7 @@ export default function CharacterGraphic({ selectedOptions }: Props) {
     return (
         <div className="character-graphic">
             {imageSrc ? (
-                <img src={imageSrc} alt="Character preview" style={{ maxWidth: '100%', height: 'auto' }} />
+                <img src={imageSrc} alt="Character preview" style={{ maxWidth: '300px', width: '100%', height: 'auto' }} />
             ) : (
                 <p>Character visual preview</p>
             )}
