@@ -257,6 +257,7 @@ export function App() {
         <CrochetPattern
           categories={categories}
           selectedOptions={selectedOptions}
+          characterName={characterName}
           onBack={() => {
             setView('builder');
             // restore URL

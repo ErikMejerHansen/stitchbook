@@ -5,10 +5,11 @@ import { getPattern, Pattern } from '../patterns';
 type Props = {
     categories: Category[];
     selectedOptions: Record<string, string>;
+    characterName: string;
     onBack: () => void;
 };
 
-export default function CrochetPattern({ categories, selectedOptions, onBack }: Props) {
+export default function CrochetPattern({ categories, selectedOptions, characterName, onBack }: Props) {
     // Build an array of pattern sections based on selected options
     const sections: Array<{ category: string; value: string; pattern: Pattern | null }> = categories.map(cat => {
         const sel = selectedOptions[cat.name];
@@ -22,7 +23,7 @@ export default function CrochetPattern({ categories, selectedOptions, onBack }: 
     return (
         <div className="crochet-pattern">
             <header className="app-header">
-                <h1>Crochet Pattern</h1>
+                <h1>Crochet Pattern: {characterName}</h1>
             </header>
 
             <div className="preview pattern-preview">
