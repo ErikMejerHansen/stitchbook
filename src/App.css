@@ -104,16 +104,11 @@ body {
 .categories {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  /* remove free space between category boxes */
-  gap: 0;
+  gap: 1rem;
 }
 
 .category {
   background: rgba(255, 255, 255, 0.5);
-  /* thicker black border for a stronger, crisper look */
-  border: 3px solid #000;
-  border-radius: 6px;
-  /* reduce top padding so the headline sits closer to the box top */
   padding: 0.5rem 1rem;
 }
 
@@ -245,9 +240,6 @@ button.enabled {
   margin: 0 auto 3rem;
   padding: 2rem;
   background: #fdf6e9;
-  /* match the thicker black border used for category boxes */
-  border: 3px solid #000;
-  border-radius: 6px;
   max-width: 600px;
 }
 

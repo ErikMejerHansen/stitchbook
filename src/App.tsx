@@ -76,6 +76,7 @@ export function App() {
         { label: 'Cloak', value: 'cloak', enabled: true },
         { label: 'Plate', value: 'plate' },
         { label: 'Mail', value: 'mail' },
+        { label: 'Gown', value: 'gown' },
       ],
     },
     {
