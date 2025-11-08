@@ -179,7 +179,7 @@ export function App() {
       const searchStart = hash.indexOf('?');
       const search = searchStart >= 0 ? hash.substring(searchStart) : '';
       const view = hash.startsWith('#pattern') ? 'pattern' : 'builder';
-      
+
       const fromQuery = parseSelections(search);
       const validated: Record<string, string> = {};
       Object.entries(fromQuery).forEach(([catName, val]) => {
