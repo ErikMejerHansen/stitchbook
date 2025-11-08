@@ -239,7 +239,6 @@ button.enabled {
   margin: 0 auto 1.5rem;
   padding: 1rem;
   background: rgba(255, 255, 255, 0.5);
-  max-width: 600px;
 }
 
 .character-name-section {
