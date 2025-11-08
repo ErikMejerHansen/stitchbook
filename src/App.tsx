@@ -225,6 +225,20 @@ export function App() {
                 onChange={(e) => setCharacterName(e.target.value)}
                 placeholder="Character Name"
               />
+              <button
+                className="name-button"
+                onClick={() => document.querySelector<HTMLInputElement>('.character-name-input')?.focus()}
+                title="Edit name"
+              >
+                ✏️
+              </button>
+              <button
+                className="name-button"
+                onClick={() => setCharacterName(getRandomName())}
+                title="Generate random name"
+              >
+                🎲
+              </button>
             </div>
             <div className="preview-content">
               <div className="preview-selections">

@@ -243,6 +243,10 @@ button.enabled {
 .character-name-section {
   text-align: center;
   margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
 }
 
 .character-name-input {
@@ -257,8 +261,9 @@ button.enabled {
   border-bottom: 2px solid transparent;
   transition: border-bottom-color 200ms ease;
   padding: 0.25rem 0.5rem;
-  width: 100%;
-  max-width: 500px;
+  flex: 0 1 auto;
+  min-width: 200px;
+  max-width: 400px;
 }
 
 .character-name-input:focus {
@@ -267,6 +272,27 @@ button.enabled {
 
 .character-name-input::placeholder {
   color: rgba(183, 82, 45, 0.5);
+}
+
+.name-button {
+  background: transparent;
+  border: none;
+  padding: 0.4rem 0.6rem;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 200ms ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.name-button:hover {
+  transform: scale(1.1);
+}
+
+.name-button:active {
+  transform: scale(0.95);
 }
 
 .preview h2 {
