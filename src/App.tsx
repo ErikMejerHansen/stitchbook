@@ -74,9 +74,9 @@ export function App() {
     {
       name: 'Torso',
       options: [
-        { label: 'Cloak', value: 'cloak', enabled: true },
+        { label: 'Cloak', value: 'cloak' },
         { label: 'Plate', value: 'plate' },
-        { label: 'Mail', value: 'mail' },
+        { label: 'Mail', value: 'mail', enabled: true },
         { label: 'Gown', value: 'gown' },
       ],
     },
