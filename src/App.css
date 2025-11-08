@@ -165,9 +165,12 @@ body {
   transform: translateY(-50%);
 }
 
-.option-text.enabled:hover {
-  color: rgb(183, 82, 45);
-  background: rgba(255, 255, 255, 0.85);
+/* Only apply hover styles on devices that support hover (not touch screens) */
+@media (hover: hover) and (pointer: fine) {
+  .option-text.enabled:hover {
+    color: rgb(183, 82, 45);
+    background: rgba(255, 255, 255, 0.85);
+  }
 }
 
 .option-text.selected {
