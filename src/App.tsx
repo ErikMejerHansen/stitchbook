@@ -229,13 +229,6 @@ export function App() {
                 />
                 <button
                   className="name-button"
-                  onClick={() => document.querySelector<HTMLInputElement>('.character-name-input')?.focus()}
-                  title="Edit name"
-                >
-                  ✏️
-                </button>
-                <button
-                  className="name-button"
                   onClick={() => setCharacterName(getRandomName())}
                   title="Generate random name"
                 >

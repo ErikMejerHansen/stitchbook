@@ -246,18 +246,21 @@ button.enabled {
   margin-bottom: 1rem;
   display: flex;
   justify-content: center;
+  width: 100%;
 }
 
 .character-name-group {
   display: inline-flex;
   align-items: center;
   gap: 0.25rem;
+  max-width: 100%;
+  flex-wrap: nowrap;
 }
 
 .character-name-input {
   font-family: 'Cinzel Decorative', 'Eagle Lake', serif;
   font-weight: 700;
-  font-size: 1.5rem;
+  font-size: 1.2rem;
   color: rgb(183, 82, 45);
   text-align: center;
   border: none;
@@ -266,9 +269,16 @@ button.enabled {
   border-bottom: 2px solid transparent;
   transition: border-bottom-color 200ms ease;
   padding: 0.25rem 0.5rem;
-  flex: 0 1 auto;
-  min-width: 200px;
-  max-width: 400px;
+  min-width: 120px;
+  max-width: calc(100% - 50px);
+  flex-shrink: 1;
+}
+
+@media (min-width: 600px) {
+  .character-name-input {
+    font-size: 1.5rem;
+    min-width: 150px;
+  }
 }
 
 .character-name-input:focus {
