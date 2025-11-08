@@ -146,7 +146,7 @@ export function App() {
     try {
       const params = new URLSearchParams();
       Object.entries(selectedOptions).forEach(([k, v]) => params.set(k, v));
-      const url = `/pattern?${params.toString()}`;
+      const url = `#pattern?${params.toString()}`;
       window.history.pushState({ selectedOptions }, '', url);
     } catch (e) {
       // ignore history failures
@@ -174,7 +174,13 @@ export function App() {
   // On mount, restore selections and view from the URL if present. Also handle back/forward.
   useEffect(() => {
     const applyFromUrl = () => {
-      const fromQuery = parseSelections(window.location.search);
+      // Parse hash-based URL: #pattern?Race=human&Hair=bald
+      const hash = window.location.hash;
+      const searchStart = hash.indexOf('?');
+      const search = searchStart >= 0 ? hash.substring(searchStart) : '';
+      const view = hash.startsWith('#pattern') ? 'pattern' : 'builder';
+      
+      const fromQuery = parseSelections(search);
       const validated: Record<string, string> = {};
       Object.entries(fromQuery).forEach(([catName, val]) => {
         const cat = categories.find(c => c.name === catName);
@@ -194,8 +200,7 @@ export function App() {
         return validated;
       });
 
-      const desiredView = window.location.pathname.startsWith('/pattern') ? 'pattern' : 'builder';
-      setView(prev => (prev === desiredView ? prev : desiredView));
+      setView(prev => (prev === view ? prev : view));
     };
 
     applyFromUrl();
@@ -204,7 +209,11 @@ export function App() {
       applyFromUrl();
     };
     window.addEventListener('popstate', onPop);
-    return () => window.removeEventListener('popstate', onPop);
+    window.addEventListener('hashchange', onPop);
+    return () => {
+      window.removeEventListener('popstate', onPop);
+      window.removeEventListener('hashchange', onPop);
+    };
     // categories is intentionally omitted: categories are static in this app and
     // including it here caused the effect to re-run on every render (categories recreated),
     // which led to update loops. Using an empty dependency array is fine for static data.
@@ -273,7 +282,7 @@ export function App() {
           onBack={() => {
             setView('builder');
             // restore URL
-            try { window.history.pushState({}, '', '/'); } catch { }
+            try { window.history.pushState({}, '', '#'); } catch { }
           }}
         />
       )}
