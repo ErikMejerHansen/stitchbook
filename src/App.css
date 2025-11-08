@@ -81,12 +81,14 @@ body {
   color: rgb(183, 82, 45);
   /* use the user-provided font with sensible fallbacks */
   font-family: 'Cinzel Decorative', 'Eagle Lake', 'Palatino', 'Times New Roman', serif;
-  /* prefer the bold variant for headings */
-  font-weight: 700;
+  /* prefer the Black variant for headings */
+  font-weight: 900;
   font-size: 2rem;
   margin: 0;
-  text-shadow: 2px 2px 0 #ffeedd;
   text-align: center;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
 }
 
 /* Use the bold Cinzel for section headings for visual consistency */
