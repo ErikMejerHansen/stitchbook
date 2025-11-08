@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import './App.css';
 import Categories from './components/Categories';
+import CharacterGraphic from './components/CharacterGraphic';
 import CrochetPattern from './components/CrochetPattern';
 import { Category } from './types';
 
@@ -66,7 +67,7 @@ export function App() {
       name: 'Facial Hair',
       options: [
         { label: 'None', value: 'none', enabled: true },
-        { label: 'Full Beard', value: 'full_beard' },
+        { label: 'Full Beard', value: 'full_beard', enabled: true },
         { label: 'Mustache', value: 'mustache' },
       ],
     },
@@ -83,7 +84,7 @@ export function App() {
       name: 'Legs',
       options: [
         { label: 'Low Boots', value: 'low_boots', enabled: true },
-        { label: 'High Boots', value: 'high_boots' },
+        { label: 'High Boots', value: 'high_boots', enabled: true },
         { label: 'Mail', value: 'mail' },
         { label: 'Bare Feet', value: 'bare_feet' },
       ],
@@ -218,27 +219,29 @@ export function App() {
           </header>
           <div className="preview">
             <div className="character-name-section">
-              <input
-                type="text"
-                className="character-name-input"
-                value={characterName}
-                onChange={(e) => setCharacterName(e.target.value)}
-                placeholder="Character Name"
-              />
-              <button
-                className="name-button"
-                onClick={() => document.querySelector<HTMLInputElement>('.character-name-input')?.focus()}
-                title="Edit name"
-              >
-                ✏️
-              </button>
-              <button
-                className="name-button"
-                onClick={() => setCharacterName(getRandomName())}
-                title="Generate random name"
-              >
-                🎲
-              </button>
+              <div className="character-name-group">
+                <input
+                  type="text"
+                  className="character-name-input"
+                  value={characterName}
+                  onChange={(e) => setCharacterName(e.target.value)}
+                  placeholder="Character Name"
+                />
+                <button
+                  className="name-button"
+                  onClick={() => document.querySelector<HTMLInputElement>('.character-name-input')?.focus()}
+                  title="Edit name"
+                >
+                  ✏️
+                </button>
+                <button
+                  className="name-button"
+                  onClick={() => setCharacterName(getRandomName())}
+                  title="Generate random name"
+                >
+                  🎲
+                </button>
+              </div>
             </div>
             <div className="preview-content">
               <div className="preview-selections">
@@ -254,7 +257,9 @@ export function App() {
                 ))}
               </div>
               <div className="preview-divider"></div>
-              <div className="preview-graphic">Character graphic will appear here</div>
+              <div className="preview-graphic">
+                <CharacterGraphic selectedOptions={selectedOptions} />
+              </div>
             </div>
           </div>
           <Categories categories={categories} selectedOptions={selectedOptions} onSelect={handleOptionSelect} />
