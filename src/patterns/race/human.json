@@ -1,16 +1,52 @@
 {
     "title": "Human",
-    "description": "Basic human body proportions pattern",
+    "description": "Human head",
     "stitches": [
         {
-            "step": "Ch 6, join to form ring"
+            "step": "R1: Magic ring: 6sc (6)"
         },
         {
-            "step": "Round 1: 6 sc in ring"
+            "step": "R2: *inc* (12)"
         },
         {
-            "step": "Round 2: inc around (12)"
+            "step": "R3: *1SC, inc* (18)"
+        },
+        {
+            "step": "R4: *2sc, inc* (24)"
+        },
+        {
+            "step": "R5: *3sc, inc* (30)"
+        },
+        {
+            "step": "R6: 14sc, inc, inc, 14 (32)"
+        },
+        {
+            "step": "R7-R8: sc around (32)"
+        },
+        {
+            "step": "R9: sc around. Mark Eyes (TODO: add where to mark for eyes)(32)"
+        },
+        {
+            "step": "R10: 10sc, inc, 1sc, inc(15), 1sc, inc, 2sc, inc, 1sc, inc(25), 1sc, inc, 10sc (38)"
+        },
+        {
+            "step": "R11-R13: Sc around (38)"
+        },
+        {
+            "step": "R14: 10sc, dec, 1sc, dec, 1sc, dec, 4sc, dec, 1sc, dec, 1sc, dec, 8sc (32) "
+        },
+        {
+            "step": "R15: 4sc, dec *6, 4sc, dec *6 (20)"
+        },
+        {
+            "step": "R16: 1sc, dec*6, 1sc (14)"
+        },
+        {
+            "step": "Add eyes, stuff with fiberfill"
+        },
+        {
+            "step": "Optional: Embroider eyelashes, eyebrows, mouth, nose as desired"
         }
     ],
-    "notes": "PLACEHOLDER PATTERN: This is a basic template and should be refined for actual use. Adjust as needed for the human base shape."
+    "notes": "Work in progress: This is a work in progress pattern that needs further refinement."
 }

@@ -2,6 +2,11 @@ import React from 'react';
 import { Category } from '../types';
 import { getPattern, Pattern } from '../patterns';
 
+// Import images statically so Parcel can bundle them
+const STEP_IMAGES: Record<string, string> = {
+    'human_torso_mail.jpg': new URL('../assets/human_torso_mail.jpg', import.meta.url).toString(),
+};
+
 type Props = {
     categories: Category[];
     selectedOptions: Record<string, string>;
@@ -40,9 +45,29 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
                                 {s.pattern.description && <div className="pattern-description">{s.pattern.description}</div>}
                                 {s.pattern.stitches && s.pattern.stitches.length > 0 && (
                                     <ol className="pattern-steps">
-                                        {s.pattern.stitches.map((st, i) => (
-                                            <li key={i} className="pattern-step">{st.step}</li>
-                                        ))}
+                                        {s.pattern.stitches.map((st, i) => {
+                                            const imageUrl = st.image ? STEP_IMAGES[st.image] : null;
+
+                                            return (
+                                                <li key={i} className="pattern-step">
+                                                    {st.step}
+                                                    {imageUrl && (
+                                                        <div className="step-image">
+                                                            <img
+                                                                src={imageUrl}
+                                                                alt={`Step ${i + 1}`}
+                                                                style={{ maxWidth: '400px', width: '100%', marginTop: '8px' }}
+                                                            />
+                                                        </div>
+                                                    )}
+                                                    {st.image && !imageUrl && (
+                                                        <div className="step-image-error" style={{ color: '#888', fontStyle: 'italic', marginTop: '4px' }}>
+                                                            (Image not found: {st.image})
+                                                        </div>
+                                                    )}
+                                                </li>
+                                            );
+                                        })}
                                     </ol>
                                 )}
                                 {s.pattern.notes && <div className="pattern-notes"><strong>Notes:</strong> {s.pattern.notes}</div>}
