@@ -49,19 +49,19 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
                                             const imageUrl = st.image ? STEP_IMAGES[st.image] : null;
 
                                             return (
-                                                <li key={i} className="pattern-step">
-                                                    {st.step}
+                                                <li key={i} className="pattern-step" style={{ display: 'flex', alignItems: 'flex-start', gap: '16px' }}>
+                                                    <span style={{ flex: 1 }}>{st.step}</span>
                                                     {imageUrl && (
                                                         <div className="step-image">
                                                             <img
                                                                 src={imageUrl}
                                                                 alt={`Step ${i + 1}`}
-                                                                style={{ maxWidth: '400px', width: '100%', marginTop: '8px' }}
+                                                                style={{ maxWidth: '300px', width: '100%' }}
                                                             />
                                                         </div>
                                                     )}
                                                     {st.image && !imageUrl && (
-                                                        <div className="step-image-error" style={{ color: '#888', fontStyle: 'italic', marginTop: '4px' }}>
+                                                        <div className="step-image-error" style={{ color: '#888', fontStyle: 'italic' }}>
                                                             (Image not found: {st.image})
                                                         </div>
                                                     )}
