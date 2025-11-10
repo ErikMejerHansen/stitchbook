@@ -464,6 +464,12 @@ button.enabled {
   padding-left: 0.5em;
 }
 
+.step-image {
+  background: white;
+  padding: 8px;
+  border-radius: 4px;
+}
+
 .pattern-notes {
   margin-top: 0.5rem;
   color: #666;
