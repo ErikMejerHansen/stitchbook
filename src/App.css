@@ -454,10 +454,14 @@ button.enabled {
 
 .pattern-steps {
   margin-top: 0.5rem;
+  padding-left: 0;
+  list-style-position: outside;
+  margin-left: 3em;
 }
 
 .pattern-step {
-  margin-bottom: 0.375rem;
+  margin-bottom: 0.75rem;
+  padding-left: 0.5em;
 }
 
 .pattern-notes {
