@@ -72,10 +72,10 @@
             "step": "R20: sc, fill along the way"
         },
         {
-            "step": "R21: sc"
+            "step": "R21: sc around"
         },
         {
-            "step": "R22: sc"
+            "step": "R22: sc around"
         },
         {
             "step": "R23: BLO: sc around"
@@ -84,7 +84,7 @@
             "step": "R24: *1sc, dec*"
         },
         {
-            "step": "R25: *dec*"
+            "step": "R25: *dec* around"
         },
         {
             "step": "R26: Close off"
