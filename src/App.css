@@ -479,3 +479,301 @@ button.enabled {
   text-align: center;
   margin-top: 1.25rem;
 }
+
+/* Card Builder Styles */
+.card-builder {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 200px);
+  padding: 2rem 1rem;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card.preview-card {
+  max-width: 800px;
+}
+
+.card-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.progress-indicator {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.card-title {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 2rem;
+  color: rgb(183, 82, 45);
+  margin: 0;
+}
+
+.card-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.option-card {
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 1.5rem 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 1.1rem;
+  position: relative;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.option-card:hover:not(.disabled) {
+  border-color: rgb(183, 82, 45);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(183, 82, 45, 0.2);
+}
+
+.option-card.selected {
+  background: rgb(183, 82, 45);
+  border-color: rgb(183, 82, 45);
+  color: white;
+}
+
+.option-card.disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  background: #f5f5f5;
+  pointer-events: none;
+}
+
+.option-label {
+  font-weight: 500;
+  color: #333;
+}
+
+.option-card.selected .option-label {
+  color: white;
+}
+
+.option-card.disabled .option-label {
+  color: #999;
+}
+
+.checkmark {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  font-size: 1.2rem;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.primary-button,
+.secondary-button {
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  font-weight: 500;
+}
+
+.primary-button {
+  background: rgb(183, 82, 45);
+  color: white;
+  flex: 1;
+}
+
+.primary-button:hover:not(:disabled) {
+  background: rgb(163, 72, 35);
+}
+
+.primary-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.secondary-button {
+  background: white;
+  color: rgb(183, 82, 45);
+  border: 2px solid rgb(183, 82, 45);
+}
+
+.secondary-button:hover:not(:disabled) {
+  background: rgba(183, 82, 45, 0.1);
+}
+
+.secondary-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Preview Card Styles */
+.preview-graphic-container {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.preview-heading {
+  font-family: 'Cinzel Decorative', serif;
+  color: rgb(183, 82, 45);
+  margin-top: 0;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.preview-content {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.preview-graphic {
+  flex: 0 0 250px;
+  min-width: 0;
+}
+
+.preview-selections {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.preview-selections h3 {
+  font-family: 'Cinzel Decorative', serif;
+  color: rgb(183, 82, 45);
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.selections-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.selection-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 4px;
+}
+
+.selection-category {
+  font-weight: 600;
+  color: #333;
+  min-width: 80px;
+  flex-shrink: 0;
+  font-size: 0.9rem;
+}
+
+.selection-value {
+  flex: 1;
+  color: #666;
+  font-size: 0.9rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.edit-button {
+  background: transparent;
+  color: rgb(183, 82, 45);
+  border: 1px solid rgb(183, 82, 45);
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.edit-button:hover {
+  background: rgb(183, 82, 45);
+  color: white;
+}
+
+.character-name-input-container {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .card {
+    padding: 1rem;
+  }
+
+  .card-title {
+    font-size: 1.5rem;
+  }
+
+  .card-options {
+    grid-template-columns: 1fr;
+  }
+
+  .preview-graphic-container {
+    margin-bottom: 1rem;
+  }
+
+  .preview-heading {
+    margin-bottom: 0.75rem;
+  }
+
+  .selections-grid {
+    grid-template-columns: 1fr;
+    margin-bottom: 1rem;
+  }
+
+  .selection-item {
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    padding: 0.4rem 0.5rem;
+  }
+
+  .selection-category {
+    min-width: auto;
+    width: 100%;
+    font-size: 0.85rem;
+  }
+
+  .selection-value {
+    flex: 1;
+    font-size: 0.9rem;
+  }
+
+  .edit-button {
+    padding: 0.2rem 0.6rem;
+    font-size: 0.85rem;
+  }
+
+  .character-name-input {
+    font-size: 1.2rem;
+  }
+
+  .app-header h1 {
+    font-size: 1.5rem;
+  }
+}

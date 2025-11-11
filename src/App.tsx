@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import './App.css';
-import Categories from './components/Categories';
-import CharacterGraphic from './components/CharacterGraphic';
+import CardBuilder from './components/CardBuilder';
 import CrochetPattern from './components/CrochetPattern';
 import { Category } from './types';
 
@@ -130,10 +129,14 @@ export function App() {
     }));
   };
 
-  const handleGeneratePattern = () => {
-    // Check if all categories have been selected
+  const handleGeneratePattern = (selections?: Record<string, string>) => {
+    // Use provided selections or fall back to state
+    const selectionsToCheck = selections || selectedOptions;
+    
+    // Check if all categories with enabled options have been selected
     const missingSelections = categories
-      .filter(category => !selectedOptions[category.name])
+      .filter(category => category.options.some(opt => opt.enabled === true))
+      .filter(category => !selectionsToCheck[category.name])
       .map(category => category.name);
 
     if (missingSelections.length > 0) {
@@ -145,9 +148,9 @@ export function App() {
     // optionally update the URL so the user can bookmark/share
     try {
       const params = new URLSearchParams();
-      Object.entries(selectedOptions).forEach(([k, v]) => params.set(k, v));
+      Object.entries(selectionsToCheck).forEach(([k, v]) => params.set(k, v));
       const url = `#pattern?${params.toString()}`;
-      window.history.pushState({ selectedOptions }, '', url);
+      window.history.pushState({ selectedOptions: selectionsToCheck }, '', url);
     } catch (e) {
       // ignore history failures
     }
@@ -226,53 +229,17 @@ export function App() {
           <header className="app-header">
             <h1>The Adventurer's Stitchbook</h1>
           </header>
-          <div className="preview">
-            <div className="character-name-section">
-              <div className="character-name-group">
-                <input
-                  type="text"
-                  className="character-name-input"
-                  value={characterName}
-                  onChange={(e) => setCharacterName(e.target.value)}
-                  placeholder="Character Name"
-                />
-                <button
-                  className="name-button"
-                  onClick={() => setCharacterName(getRandomName())}
-                  title="Generate random name"
-                >
-                  🎲
-                </button>
-              </div>
-            </div>
-            <div className="preview-content">
-              <div className="preview-selections">
-                {categories.map(category => (
-                  <div key={category.name} className="preview-item">
-                    <div className="preview-label">{category.name}</div>
-                    <div className="preview-value">
-                      {selectedOptions[category.name]
-                        ? category.options.find(opt => opt.value === selectedOptions[category.name])?.label
-                        : '—'}
-                    </div>
-                  </div>
-                ))}
-              </div>
-              <div className="preview-divider"></div>
-              <div className="preview-graphic">
-                <CharacterGraphic selectedOptions={selectedOptions} />
-              </div>
-            </div>
-          </div>
-          <Categories categories={categories} selectedOptions={selectedOptions} onSelect={handleOptionSelect} />
-          <div className="generate-section">
-            <button
-              className="generate-button"
-              onClick={handleGeneratePattern}
-            >
-              Generate Pattern
-            </button>
-          </div>
+          <CardBuilder
+            categories={categories}
+            characterName={characterName}
+            onCharacterNameChange={setCharacterName}
+            initialSelections={selectedOptions}
+            initialStep={Object.keys(selectedOptions).length > 0 ? categories.length : 0}
+            onComplete={(selections) => {
+              setSelectedOptions(selections);
+              handleGeneratePattern(selections);
+            }}
+          />
         </>
       ) : (
         <CrochetPattern

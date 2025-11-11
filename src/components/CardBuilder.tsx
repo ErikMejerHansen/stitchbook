@@ -1,0 +1,164 @@
+import React, { useState } from 'react';
+import { Category } from '../types';
+import CharacterGraphic from './CharacterGraphic';
+
+type Props = {
+    categories: Category[];
+    characterName: string;
+    onCharacterNameChange: (name: string) => void;
+    onComplete: (selections: Record<string, string>) => void;
+    initialSelections?: Record<string, string>;
+    initialStep?: number;
+};
+
+export default function CardBuilder({ categories, characterName, onCharacterNameChange, onComplete, initialSelections = {}, initialStep = 0 }: Props) {
+    const [currentStep, setCurrentStep] = useState(initialStep);
+    const [selections, setSelections] = useState<Record<string, string>>(initialSelections);
+
+    const isPreviewStep = currentStep === categories.length;
+    const currentCategory = !isPreviewStep ? categories[currentStep] : null;
+
+    const handleSelect = (value: string) => {
+        if (!currentCategory) return;
+        
+        const newSelections = {
+            ...selections,
+            [currentCategory.name]: value
+        };
+        setSelections(newSelections);
+        
+        // Auto-advance to next step
+        if (currentStep < categories.length) {
+            setTimeout(() => {
+                setCurrentStep(currentStep + 1);
+            }, 300);
+        }
+    };
+
+    const handleNext = () => {
+        if (currentStep < categories.length) {
+            setCurrentStep(currentStep + 1);
+        }
+    };
+
+    const handleBack = () => {
+        if (currentStep > 0) {
+            setCurrentStep(currentStep - 1);
+        }
+    };
+
+    const handleEditCategory = (categoryName: string) => {
+        const categoryIndex = categories.findIndex(cat => cat.name === categoryName);
+        if (categoryIndex !== -1) {
+            setCurrentStep(categoryIndex);
+        }
+    };
+
+    const handleGeneratePattern = () => {
+        onComplete(selections);
+    };
+
+    if (isPreviewStep) {
+        return (
+            <div className="card-builder">
+                <div className="card preview-card">
+                    <div className="character-name-input-container">
+                        <input
+                            type="text"
+                            value={characterName}
+                            onChange={(e) => onCharacterNameChange(e.target.value)}
+                            className="character-name-input"
+                            placeholder="Character Name"
+                        />
+                    </div>
+
+                    <div className="preview-graphic-container">
+                        <CharacterGraphic selectedOptions={selections} />
+                    </div>
+
+                    <h3 className="preview-heading">Your Choices:</h3>
+
+                    <div className="selections-grid">
+                        {categories.map((cat) => {
+                            const selectedValue = selections[cat.name];
+                            const selectedOption = cat.options.find(opt => opt.value === selectedValue);
+                            
+                            return (
+                                <div key={cat.name} className="selection-item">
+                                    <span className="selection-category">{cat.name}:</span>
+                                    <span className="selection-value">
+                                        {selectedOption?.label || 'Not selected'}
+                                    </span>
+                                    <button
+                                        onClick={() => handleEditCategory(cat.name)}
+                                        className="edit-button"
+                                    >
+                                        Edit
+                                    </button>
+                                </div>
+                            );
+                        })}
+                    </div>
+
+                    <div className="card-actions">
+                        <button onClick={handleBack} className="secondary-button">
+                            Back
+                        </button>
+                        <button onClick={handleGeneratePattern} className="generate-button">
+                            Generate Pattern
+                        </button>
+                    </div>
+                </div>
+            </div>
+        );
+    }
+
+    return (
+        <div className="card-builder">
+            <div className="card">
+                <div className="card-header">
+                    <div className="progress-indicator">
+                        Step {currentStep + 1} of {categories.length + 1}
+                    </div>
+                    <h2 className="card-title">{currentCategory?.name}</h2>
+                </div>
+
+                <div className="card-options">
+                    {currentCategory?.options.map((option) => {
+                        const isSelected = selections[currentCategory.name] === option.value;
+                        const isDisabled = option.enabled !== true;
+
+                        return (
+                            <button
+                                key={option.value}
+                                onClick={() => !isDisabled && handleSelect(option.value)}
+                                disabled={isDisabled}
+                                className={`option-card ${isSelected ? 'selected' : ''} ${isDisabled ? 'disabled' : ''}`}
+                            >
+                                <span className="option-label">{option.label}</span>
+                                {isSelected && <span className="checkmark">✓</span>}
+                            </button>
+                        );
+                    })}
+                </div>
+
+                <div className="card-actions">
+                    <button
+                        onClick={handleBack}
+                        disabled={currentStep === 0}
+                        className="secondary-button"
+                    >
+                        Back
+                    </button>
+                    <button
+                        onClick={handleNext}
+                        disabled={!selections[currentCategory?.name || '']}
+                        className="primary-button"
+                    >
+                        {currentStep === categories.length - 1 ? 'Preview' : 'Next'}
+                    </button>
+                </div>
+            </div>
+        </div>
+    );
+}
