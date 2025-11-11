@@ -5,6 +5,7 @@ import { getPattern, Pattern } from '../patterns';
 // Import images statically so Parcel can bundle them
 const STEP_IMAGES: Record<string, string> = {
     'human_torso_mail.jpg': new URL('../assets/human_torso_mail.jpg', import.meta.url).toString(),
+    'human_full_beard.jpg': new URL('../assets/human_full_beard.jpg', import.meta.url).toString(),
 };
 
 type Props = {

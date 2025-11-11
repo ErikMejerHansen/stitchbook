@@ -15,7 +15,8 @@
             "step": "R4: ch1, *sc, tr, sc*, turn"
         },
         {
-            "step": "Finish off, leave tail for sewing"
+            "step": "Finish off, leave tail for sewing",
+            "image": "human_full_beard.jpg"
         }
     ],
     "notes": "tr = treble crochet. Sew beard to face at desired position."
