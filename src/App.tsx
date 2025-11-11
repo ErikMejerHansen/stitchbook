@@ -132,7 +132,7 @@ export function App() {
   const handleGeneratePattern = (selections?: Record<string, string>) => {
     // Use provided selections or fall back to state
     const selectionsToCheck = selections || selectedOptions;
-    
+
     // Check if all categories with enabled options have been selected
     const missingSelections = categories
       .filter(category => category.options.some(opt => opt.enabled === true))

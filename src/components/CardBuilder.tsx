@@ -20,13 +20,13 @@ export default function CardBuilder({ categories, characterName, onCharacterName
 
     const handleSelect = (value: string) => {
         if (!currentCategory) return;
-        
+
         const newSelections = {
             ...selections,
             [currentCategory.name]: value
         };
         setSelections(newSelections);
-        
+
         // Auto-advance to next step
         if (currentStep < categories.length) {
             setTimeout(() => {
@@ -82,7 +82,7 @@ export default function CardBuilder({ categories, characterName, onCharacterName
                         {categories.map((cat) => {
                             const selectedValue = selections[cat.name];
                             const selectedOption = cat.options.find(opt => opt.value === selectedValue);
-                            
+
                             return (
                                 <div key={cat.name} className="selection-item">
                                     <span className="selection-category">{cat.name}:</span>
