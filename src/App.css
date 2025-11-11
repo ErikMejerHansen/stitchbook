@@ -431,6 +431,26 @@ button.enabled {
   color: #222;
 }
 
+.general-notes {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 1rem 1.5rem;
+  border-radius: 6px;
+  border-left: 4px solid rgb(183, 82, 45);
+  margin-bottom: 2rem;
+}
+
+.general-notes p {
+  margin: 0.5rem 0;
+}
+
+.general-notes p:first-of-type {
+  margin-top: 0;
+}
+
+.general-notes p:last-of-type {
+  margin-bottom: 0;
+}
+
 .pattern-section {
   margin-bottom: 1rem;
 }

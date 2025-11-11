@@ -32,6 +32,12 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
             </header>
 
             <div className="preview pattern-preview">
+                <div className="general-notes">
+                    <h3 className="pattern-heading">Materials & Notes</h3>
+                    <p>I use a <strong>2.5 mm hook</strong> and the <strong>cheapest 8/4 cotton yarn</strong> I can find.</p>
+                    <p>The pattern does not define specific color choices - pick the yarn you have and colors you like!</p>
+                </div>
+
                 {sections.map((s) => (
                     <section key={s.category} className="pattern-section">
                         <h3 className="pattern-heading">{s.category}</h3>
