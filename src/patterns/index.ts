@@ -3,7 +3,9 @@ import torso_cloak from './torso/cloak.json';
 import torso_chain_mail from './torso/chain.json';
 import legs_low_boots from './legs/boots.json';
 import left_arm_sword from './left_arm/sword.json';
+import left_arm_shield from './left_arm/shield.json';
 import right_arm_sword from './right_arm/sword.json';
+import right_arm_shield from './right_arm/shield.json';
 import accessories_none from './accessories/none.json';
 import hair_bald from './hair/bald.json';
 import hair_short from './hair/short.json';
@@ -25,7 +27,9 @@ const PATTERNS: Record<string, Pattern> = {
     'torso/mail': torso_chain_mail as any,
     'legs/boots': legs_low_boots as any,
     'left_arm/sword': left_arm_sword as any,
+    'left_arm/shield': left_arm_shield as any,
     'right_arm/sword': right_arm_sword as any,
+    'right_arm/shield': right_arm_shield as any,
     'accessories/none': accessories_none as any,
     'hair/bald': hair_bald as any,
     'hair/short': hair_short as any,

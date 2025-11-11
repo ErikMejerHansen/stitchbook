@@ -1,0 +1,25 @@
+{
+    "title": "Shield",
+    "description": "Round shield with embroidered center",
+    "stitches": [
+        {
+            "step": "R1: MR8"
+        },
+        {
+            "step": "R2: Inc around"
+        },
+        {
+            "step": "R3: Inc around"
+        },
+        {
+            "step": "R4: Change color, BLO sc around"
+        },
+        {
+            "step": "Finish off"
+        },
+        {
+            "step": "Embroider the center, use this to attach magnet to the backside of the shield"
+        }
+    ],
+    "notes": "MR8 = Magic Ring with 8 stitches, BLO = Back Loops Only. Attach a small magnet to the back so the shield can be positioned on the character."
+}

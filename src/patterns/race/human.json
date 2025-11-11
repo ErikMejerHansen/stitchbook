@@ -3,50 +3,92 @@
     "description": "Human head",
     "stitches": [
         {
-            "step": "R1: Magic ring: 6sc (6)"
+            "step": "R1: MR6"
         },
         {
-            "step": "R2: *inc* (12)"
+            "step": "R2: *inc*"
         },
         {
-            "step": "R3: *1SC, inc* (18)"
+            "step": "R3: *1SC, inc*"
         },
         {
-            "step": "R4: *2sc, inc* (24)"
+            "step": "R4: *2sc, inc*"
         },
         {
-            "step": "R5: *3sc, inc* (30)"
+            "step": "R5: *3sc, inc*"
         },
         {
-            "step": "R6: 14sc, inc, inc, 14 (32)"
+            "step": "R6: 14sc, inc, inc, 14"
         },
         {
-            "step": "R7-R8: sc around (32)"
+            "step": "R7: sc around"
         },
         {
-            "step": "R9: sc around. Mark Eyes (TODO: add where to mark for eyes)(32)"
+            "step": "R8: sc around"
         },
         {
-            "step": "R10: 10sc, inc, 1sc, inc(15), 1sc, inc, 2sc, inc, 1sc, inc(25), 1sc, inc, 10sc (38)"
+            "step": "R9: sc around, MARK EYES"
         },
         {
-            "step": "R11-R13: Sc around (38)"
+            "step": "R10: 10sc, inc, 1sc, inc, 1sc, inc, 2sc, inc, 1sc, inc, 1sc, inc, 10sc"
         },
         {
-            "step": "R14: 10sc, dec, 1sc, dec, 1sc, dec, 4sc, dec, 1sc, dec, 1sc, dec, 8sc (32) "
+            "step": "R11: sc around"
         },
         {
-            "step": "R15: 4sc, dec *6, 4sc, dec *6 (20)"
+            "step": "R12: sc around"
         },
         {
-            "step": "R16: 1sc, dec*6, 1sc (14)"
+            "step": "R13: sc around"
         },
         {
-            "step": "Add eyes, stuff with fiberfill"
+            "step": "R14: 10sc, dec, 1sc, dec, 1sc, dec, 4sc, dec, 1sc, dec, 1sc, dec, 8sc"
         },
         {
-            "step": "Optional: Embroider eyelashes, eyebrows, mouth, nose as desired"
+            "step": "R15: 4sc, *dec*x6, 4sc, *dec*x6"
+        },
+        {
+            "step": "R16: 1sc, *dec*x6, 1sc"
+        },
+        {
+            "step": "Add eyes, fill"
+        },
+        {
+            "step": "Optional: Embroider eyelashes"
+        },
+        {
+            "step": "Optional: Embroider scar"
+        },
+        {
+            "step": "R17: Change to Torso color, FLO: *6sc, inc*"
+        },
+        {
+            "step": "R18: *7sc, inc*"
+        },
+        {
+            "step": "R19: *5sc, inc*"
+        },
+        {
+            "step": "R20: sc, fill along the way"
+        },
+        {
+            "step": "R21: sc"
+        },
+        {
+            "step": "R22: sc"
+        },
+        {
+            "step": "R23: BLO: sc around"
+        },
+        {
+            "step": "R24: *1sc, dec*"
+        },
+        {
+            "step": "R25: *dec*"
+        },
+        {
+            "step": "R26: Close off"
         }
     ],
-    "notes": "Work in progress: This is a work in progress pattern that needs further refinement."
+    "notes": "MR6 = Magic Ring with 6 stitches, FLO = Front Loop Only, BLO = Back Loop Only."
 }
