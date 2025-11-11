@@ -41,7 +41,7 @@ const getRandomName = () => CHARACTER_NAMES[Math.floor(Math.random() * CHARACTER
 
 export function App() {
   const [selectedOptions, setSelectedOptions] = useState<Record<string, string>>({});
-  const [view, setView] = useState<'builder' | 'pattern'>('builder');
+  const [view, setView] = useState<'intro' | 'builder' | 'pattern'>('intro');
   const [characterName, setCharacterName] = useState<string>(getRandomName());
 
   const categories: Category[] = [
@@ -181,7 +181,13 @@ export function App() {
       const hash = window.location.hash;
       const searchStart = hash.indexOf('?');
       const search = searchStart >= 0 ? hash.substring(searchStart) : '';
-      const view = hash.startsWith('#pattern') ? 'pattern' : 'builder';
+
+      let view: 'intro' | 'builder' | 'pattern' = 'intro';
+      if (hash.startsWith('#pattern')) {
+        view = 'pattern';
+      } else if (hash.startsWith('#builder')) {
+        view = 'builder';
+      }
 
       const fromQuery = parseSelections(search);
       const validated: Record<string, string> = {};
@@ -224,7 +230,42 @@ export function App() {
 
   return (
     <div className="character-creator">
-      {view === 'builder' ? (
+      {view === 'intro' ? (
+        <>
+          <header className="app-header">
+            <h1>The Adventurer's Stitchbook</h1>
+          </header>
+          <div className="card-builder">
+            <div className="card intro-card">
+              <div className="intro-content">
+                <p className="intro-text">
+                  Welcome, brave crafter! Within these pages lies the power to bring your own
+                  heroic companion to life, one stitch at a time.
+                </p>
+                <p className="intro-text">
+                  Whether you seek a noble knight in shining armor, a cunning rogue with daggers
+                  drawn, or a wise wizard with staff in hand, the choice is yours. Select from
+                  various races, hairstyles, weapons, and accessories to create a truly unique
+                  crochet adventurer.
+                </p>
+                <p className="intro-text">
+                  Each pattern is carefully crafted with detailed instructions to guide you from
+                  the first magic ring to the final embellishment. Your creation awaits!
+                </p>
+              </div>
+              <button
+                onClick={() => {
+                  setView('builder');
+                  try { window.history.pushState({}, '', '#builder'); } catch { }
+                }}
+                className="primary-button design-button"
+              >
+                Design Your Own Adventurer
+              </button>
+            </div>
+          </div>
+        </>
+      ) : view === 'builder' ? (
         <>
           <header className="app-header">
             <h1>The Adventurer's Stitchbook</h1>

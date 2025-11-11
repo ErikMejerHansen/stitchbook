@@ -628,6 +628,37 @@ button.enabled {
   cursor: not-allowed;
 }
 
+/* Intro Card Styles */
+.intro-card {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.intro-content {
+  margin-bottom: 2rem;
+}
+
+.intro-text {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #333;
+  margin-bottom: 1.25rem;
+  text-align: left;
+}
+
+.intro-text:first-child {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.design-button {
+  font-size: 1.2rem;
+  padding: 1rem 2rem;
+  width: 100%;
+  max-width: 400px;
+}
+
 /* Preview Card Styles */
 .preview-graphic-container {
   text-align: center;
