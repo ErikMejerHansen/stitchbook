@@ -1,7 +1,7 @@
 import race_human from './race/human.json';
 import torso_cloak from './torso/cloak.json';
 import torso_chain_mail from './torso/chain.json';
-import legs_low_boots from './legs/low_boots.json';
+import legs_low_boots from './legs/boots.json';
 import left_arm_sword from './left_arm/sword.json';
 import right_arm_sword from './right_arm/sword.json';
 import accessories_none from './accessories/none.json';
@@ -23,7 +23,7 @@ const PATTERNS: Record<string, Pattern> = {
     'race/human': race_human as any,
     'torso/cloak': torso_cloak as any,
     'torso/mail': torso_chain_mail as any,
-    'legs/low_boots': legs_low_boots as any,
+    'legs/boots': legs_low_boots as any,
     'left_arm/sword': left_arm_sword as any,
     'right_arm/sword': right_arm_sword as any,
     'accessories/none': accessories_none as any,

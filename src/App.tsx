@@ -82,8 +82,7 @@ export function App() {
     {
       name: 'Legs',
       options: [
-        { label: 'Low Boots', value: 'low_boots' },
-        { label: 'High Boots', value: 'high_boots', enabled: true },
+        { label: 'Boots', value: 'boots', enabled: true },
         { label: 'Mail', value: 'mail' },
         { label: 'Bare Feet', value: 'bare_feet' },
       ],
