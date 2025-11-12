@@ -1,16 +1,52 @@
 {
     "title": "Sword (Right Arm)",
-    "description": "Small sword prop for right arm",
+    "description": "A sword for the right arm",
     "stitches": [
         {
-            "step": "Ch 6"
+            "step": "Blade R1: ch13, turn, sc2, hdc"
         },
         {
-            "step": "Row 1: sc across"
+            "step": "R2: ch13, turn, sc2, hdc"
         },
         {
-            "step": "Finish and stiffen as needed"
+            "step": "R3: Fold and sc together"
+        },
+        {
+            "step": "R4: Finish off, leave tail for sewing"
+        },
+        {
+            "step": "Cross guard R1: ch11, turn, sc10, turn"
+        },
+        {
+            "step": "R2: ch1, sc10, turn"
+        },
+        {
+            "step": "R3: ch1, sc10, turn"
+        },
+        {
+            "step": "R4: Fold lengthwise, sc together, insert magnet halfway"
+        },
+        {
+            "step": "Grip R1: MR4"
+        },
+        {
+            "step": "R2: sc around"
+        },
+        {
+            "step": "R3: sc around"
+        },
+        {
+            "step": "R4: sc around"
+        },
+        {
+            "step": "R5: sc around"
+        },
+        {
+            "step": "R6: Finish off, leave tail for sewing"
+        },
+        {
+            "step": "Assembly: Sew cross guard to blade, sew grip to cross guard"
         }
     ],
-    "notes": "PLACEHOLDER PATTERN: This is a basic template and should be refined for actual use. Decorative sword — adjust length by adding rows."
+    "notes": "hdc = half double crochet. Optional: You can make the blade stiffer by wet blocking with a bit of water and glue mix"
 }
