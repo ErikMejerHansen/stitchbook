@@ -49,13 +49,8 @@ body {
   /* Use the Cinzel Decorative regular for body text (400). If you prefer a
      more readable body font, switch this back to Eagle Lake or similar. */
   font-family: 'Cinzel Decorative', 'Eagle Lake', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
-  /* tiled parchment texture applied to the whole page */
-  background-image: url('./assets/parchment.png');
-  background-size: 240px 240px;
-  background-position: center;
-  background-repeat: repeat;
-  background-color: #fff;
-  /* fallback color */
+  /* subtle gradient background */
+  background: linear-gradient(135deg, #f5f0e8 0%, #e8dfd0 100%);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -546,12 +541,15 @@ button.enabled {
 }
 
 .card {
-  background: rgba(255, 255, 255, 0.9);
-  border-radius: 12px;
+  background: #faf8f5;
+  border: 32px solid transparent;
+  border-image-source: url('./assets/9-patch.png');
+  border-image-slice: 124;
+  border-image-repeat: repeat;
   padding: 2rem;
   max-width: 600px;
   width: 100%;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15), 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
 .card.preview-card {
