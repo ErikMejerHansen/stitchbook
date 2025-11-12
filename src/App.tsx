@@ -148,8 +148,9 @@ export function App() {
     try {
       const params = new URLSearchParams();
       Object.entries(selectionsToCheck).forEach(([k, v]) => params.set(k, v));
+      params.set('name', characterName);
       const url = `#pattern?${params.toString()}`;
-      window.history.pushState({ selectedOptions: selectionsToCheck }, '', url);
+      window.history.pushState({ selectedOptions: selectionsToCheck, characterName }, '', url);
     } catch (e) {
       // ignore history failures
     }
@@ -190,13 +191,24 @@ export function App() {
 
       const fromQuery = parseSelections(search);
       const validated: Record<string, string> = {};
+      let nameFromUrl = '';
+
       Object.entries(fromQuery).forEach(([catName, val]) => {
+        if (catName === 'name') {
+          nameFromUrl = val;
+          return;
+        }
         const cat = categories.find(c => c.name === catName);
         if (!cat) return;
         const option = cat.options.find(o => o.value === val);
         if (!option) return;
         validated[catName] = val;
       });
+
+      // Restore character name from URL if present
+      if (nameFromUrl) {
+        setCharacterName(nameFromUrl);
+      }
 
       // Only update state if something actually changed to avoid re-render loops
       setSelectedOptions(prev => {
