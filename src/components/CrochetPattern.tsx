@@ -106,9 +106,9 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
             });
             yPosition += 5;
 
-            // Pattern sections
-            sections.forEach((section) => {
-                if (!section.value || !section.pattern) return;
+            // Pattern sections - using for...of to allow await
+            for (const section of sections) {
+                if (!section.value || !section.pattern) continue;
 
                 checkAddPage(15);
                 pdf.setFont('helvetica', 'bold');
@@ -151,8 +151,33 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
                         if (hasImage) {
                             try {
                                 const imgUrl = STEP_IMAGES[stitch.image!];
-                                const imgWidth = 60; // max width in mm
-                                const imgHeight = 40; // max height in mm
+
+                                // Load image to get actual dimensions
+                                const img = new Image();
+                                img.src = imgUrl;
+                                await new Promise((resolve) => {
+                                    img.onload = resolve;
+                                    img.onerror = resolve;
+                                });
+
+                                const maxWidth = contentWidth - 20; // Leave some margin
+                                const maxHeight = 80; // Max height in mm
+
+                                // Calculate dimensions maintaining aspect ratio
+                                let imgWidth = (img.width * 0.264583) / 2; // Convert px to mm at 96dpi, scale down
+                                let imgHeight = (img.height * 0.264583) / 2;
+
+                                // Scale down if too large
+                                if (imgWidth > maxWidth) {
+                                    const ratio = maxWidth / imgWidth;
+                                    imgWidth = maxWidth;
+                                    imgHeight = imgHeight * ratio;
+                                }
+                                if (imgHeight > maxHeight) {
+                                    const ratio = maxHeight / imgHeight;
+                                    imgHeight = maxHeight;
+                                    imgWidth = imgWidth * ratio;
+                                }
 
                                 checkAddPage(imgHeight + 5);
                                 pdf.addImage(imgUrl, 'PNG', margin + 10, yPosition, imgWidth, imgHeight);
@@ -177,7 +202,7 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
                 }
 
                 yPosition += 3;
-            });
+            }
 
             pdf.save(`${characterName || 'character'}-crochet-pattern.pdf`);
         } catch (error) {
