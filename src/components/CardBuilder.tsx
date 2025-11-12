@@ -2,6 +2,24 @@ import React, { useState } from 'react';
 import { Category } from '../types';
 import CharacterGraphic from './CharacterGraphic';
 
+// Map of selection combinations to preview images
+const PREVIEW_IMAGES: Record<string, string> = {
+    'human_bald_full_beard_mail_boots_sword_shield_none': new URL('../assets/first_preview.png', import.meta.url).toString(),
+    'human_bald_full_beard_mail_boots_shield_sword_none': new URL('../assets/second_preview.png', import.meta.url).toString(),
+    // Add more combinations as you create them
+};
+
+// Helper function to generate a key from selections
+function getPreviewKey(selections: Record<string, string>): string {
+    // Create a consistent key from selections in a specific order
+    const keys = ['Race', 'Hair', 'Facial Hair', 'Torso', 'Legs', 'Left Arm', 'Right Arm', 'Accessories'];
+    return keys
+        .map(key => selections[key] || 'none')
+        .join('_')
+        .toLowerCase()
+        .replace(/\s+/g, '_');
+}
+
 type Props = {
     categories: Category[];
     characterName: string;
@@ -73,7 +91,27 @@ export default function CardBuilder({ categories, characterName, onCharacterName
                     </div>
 
                     <div className="preview-graphic-container">
-                        <CharacterGraphic selectedOptions={selections} />
+                        {(() => {
+                            const previewKey = getPreviewKey(selections);
+                            const previewImageUrl = PREVIEW_IMAGES[previewKey];
+
+                            return previewImageUrl ? (
+                                <img
+                                    src={previewImageUrl}
+                                    alt="Your finished character preview"
+                                    style={{ maxWidth: '100%', height: 'auto', borderRadius: '8px' }}
+                                />
+                            ) : (
+                                <div style={{
+                                    padding: '2rem',
+                                    textAlign: 'center',
+                                    color: '#666',
+                                    fontStyle: 'italic'
+                                }}>
+                                    No preview available for this combination yet
+                                </div>
+                            );
+                        })()}
                     </div>
 
                     <h3 className="preview-heading">Your Choices:</h3>
