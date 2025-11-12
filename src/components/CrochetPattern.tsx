@@ -33,6 +33,13 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
             </header>
 
             <div className="preview pattern-preview">
+                <div className="warning-box">
+                    <h3 className="warning-heading">⚠️ Pattern Testing Notice</h3>
+                    <p>These patterns have not been thoroughly tested! If you find an issue, I'd love to hear from you.</p>
+                    <p>You can contact me at: <a href="mailto:this_pattern_is_wrong@adventurersstitchbook.quest">this_pattern_is_wrong@adventurersstitchbook.quest</a></p>
+                    <p>(Also: Sorry!)</p>
+                </div>
+
                 <div className="general-notes">
                     <h3 className="pattern-heading">Materials & Notes</h3>
                     <p>I use a <strong>2.5 mm hook</strong> and the <strong>cheapest 8/4 cotton yarn</strong> I can find.</p>
