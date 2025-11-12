@@ -28,61 +28,156 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
     });
 
     const handleDownloadPDF = async () => {
-        const element = document.querySelector('.pattern-preview') as HTMLElement;
-        if (!element) return;
-
         try {
-            const canvas = await html2canvas(element, {
-                scale: 1.5,
-                useCORS: true,
-                logging: false,
-            });
-
-            const imgData = canvas.toDataURL('image/jpeg', 0.85);
             const pdf = new jsPDF('p', 'mm', 'a4');
-
-            const pdfWidth = pdf.internal.pageSize.getWidth();
-            const pdfHeight = pdf.internal.pageSize.getHeight();
-            const margin = 10;
-            const contentWidth = pdfWidth - (2 * margin);
-
-            const imgWidth = canvas.width;
-            const imgHeight = canvas.height;
-            const ratio = contentWidth / imgWidth;
-            const scaledHeight = imgHeight * ratio;
-
+            const pageWidth = pdf.internal.pageSize.getWidth();
+            const pageHeight = pdf.internal.pageSize.getHeight();
+            const margin = 15;
+            const contentWidth = pageWidth - (2 * margin);
             let yPosition = margin;
-            let remainingHeight = scaledHeight;
-            let sourceY = 0;
 
-            while (remainingHeight > 0) {
-                const pageContentHeight = pdfHeight - (2 * margin);
-                const heightToAdd = Math.min(remainingHeight, pageContentHeight);
-
-                // Calculate the source height in original image pixels
-                const sourceHeight = heightToAdd / ratio;
-
-                // Create a temporary canvas for this page's content
-                const pageCanvas = document.createElement('canvas');
-                pageCanvas.width = imgWidth;
-                pageCanvas.height = sourceHeight;
-                const pageCtx = pageCanvas.getContext('2d');
-
-                if (pageCtx) {
-                    pageCtx.drawImage(canvas, 0, sourceY, imgWidth, sourceHeight, 0, 0, imgWidth, sourceHeight);
-                    const pageImgData = pageCanvas.toDataURL('image/jpeg', 0.85);
-
-                    pdf.addImage(pageImgData, 'JPEG', margin, yPosition, contentWidth, heightToAdd);
-                }
-
-                remainingHeight -= heightToAdd;
-                sourceY += sourceHeight;
-
-                if (remainingHeight > 0) {
+            // Helper to add new page if needed
+            const checkAddPage = (requiredSpace: number) => {
+                if (yPosition + requiredSpace > pageHeight - margin) {
                     pdf.addPage();
                     yPosition = margin;
                 }
-            }
+            };
+
+            // Title
+            pdf.setFontSize(18);
+            pdf.setFont('helvetica', 'bold');
+            pdf.text(`Crochet Pattern: ${characterName}`, margin, yPosition);
+            yPosition += 10;
+
+            // Warning box
+            checkAddPage(25);
+            pdf.setFontSize(10);
+            pdf.setFont('helvetica', 'bold');
+            pdf.text('️Pattern Testing Notice', margin, yPosition);
+            yPosition += 6;
+            pdf.setFont('helvetica', 'normal');
+            pdf.setFontSize(9);
+            const warningText = pdf.splitTextToSize(
+                'These patterns have not been thoroughly tested! If you find an issue, I\'d love to hear from you. You can contact me at: info@adventurersstitchbook.quest (Also: Sorry!)',
+                contentWidth
+            );
+            pdf.text(warningText, margin, yPosition);
+            yPosition += warningText.length * 4 + 5;
+
+            // Materials & Notes
+            checkAddPage(20);
+            pdf.setFont('helvetica', 'bold');
+            pdf.setFontSize(11);
+            pdf.text('Materials & Notes', margin, yPosition);
+            yPosition += 6;
+            pdf.setFont('helvetica', 'normal');
+            pdf.setFontSize(9);
+            const materialsText = [
+                'I use a 2.5 mm hook and the cheapest 8/4 cotton yarn I can find.',
+                'The pattern does not define specific color choices - pick the yarn you have and colors you like!',
+            ];
+            materialsText.forEach(line => {
+                const split = pdf.splitTextToSize(line, contentWidth);
+                checkAddPage(split.length * 4 + 2);
+                pdf.text(split, margin, yPosition);
+                yPosition += split.length * 4 + 2;
+            });
+            yPosition += 3;
+
+            // Magnets section
+            checkAddPage(20);
+            pdf.setFont('helvetica', 'bold');
+            pdf.setFontSize(11);
+            pdf.text('Magnets', margin, yPosition);
+            yPosition += 6;
+            pdf.setFont('helvetica', 'normal');
+            pdf.setFontSize(9);
+            const magnetsText = [
+                'I use magnets in these patterns for securing pieces together and allowing for adjustable positioning on the character and to allow for changing the equipment the character wields.',
+                'I\'m using 4x1 mm disc magnets, available from various online retailers, but you can also just sew the pieces on.',
+                'Safety warning: Using magnets means that these are not suitable as toys for small children!',
+            ];
+            magnetsText.forEach(line => {
+                const split = pdf.splitTextToSize(line, contentWidth);
+                checkAddPage(split.length * 4 + 2);
+                pdf.text(split, margin, yPosition);
+                yPosition += split.length * 4 + 2;
+            });
+            yPosition += 5;
+
+            // Pattern sections
+            sections.forEach((section) => {
+                if (!section.value || !section.pattern) return;
+
+                checkAddPage(15);
+                pdf.setFont('helvetica', 'bold');
+                pdf.setFontSize(12);
+                pdf.text(section.category.toUpperCase(), margin, yPosition);
+                yPosition += 6;
+
+                pdf.setFont('helvetica', 'bold');
+                pdf.setFontSize(10);
+                pdf.text(section.pattern.title, margin, yPosition);
+                yPosition += 5;
+
+                if (section.pattern.description) {
+                    pdf.setFont('helvetica', 'italic');
+                    pdf.setFontSize(9);
+                    const desc = pdf.splitTextToSize(section.pattern.description, contentWidth);
+                    checkAddPage(desc.length * 4);
+                    pdf.text(desc, margin, yPosition);
+                    yPosition += desc.length * 4 + 3;
+                }
+
+                if (section.pattern.stitches && section.pattern.stitches.length > 0) {
+                    pdf.setFont('helvetica', 'normal');
+                    pdf.setFontSize(9);
+
+                    for (let index = 0; index < section.pattern.stitches.length; index++) {
+                        const stitch = section.pattern.stitches[index];
+                        const hasImage = stitch.image && STEP_IMAGES[stitch.image];
+
+                        // Check space needed for text + optional image
+                        const spaceNeeded = hasImage ? 50 : 5;
+                        checkAddPage(spaceNeeded);
+
+                        const stepText = `${index + 1}. ${stitch.step}`;
+                        const split = pdf.splitTextToSize(stepText, contentWidth - 5);
+                        pdf.text(split, margin + 5, yPosition);
+                        yPosition += split.length * 4 + 2;
+
+                        // Add image if available
+                        if (hasImage) {
+                            try {
+                                const imgUrl = STEP_IMAGES[stitch.image!];
+                                const imgWidth = 60; // max width in mm
+                                const imgHeight = 40; // max height in mm
+
+                                checkAddPage(imgHeight + 5);
+                                pdf.addImage(imgUrl, 'PNG', margin + 10, yPosition, imgWidth, imgHeight);
+                                yPosition += imgHeight + 3;
+                            } catch (err) {
+                                console.warn('Failed to add image to PDF:', stitch.image, err);
+                            }
+                        }
+                    }
+                    yPosition += 2;
+                }
+
+                if (section.pattern.notes) {
+                    checkAddPage(8);
+                    pdf.setFont('helvetica', 'bold');
+                    pdf.setFontSize(9);
+                    pdf.text('Notes: ', margin, yPosition);
+                    pdf.setFont('helvetica', 'normal');
+                    const notes = pdf.splitTextToSize(section.pattern.notes, contentWidth - 15);
+                    pdf.text(notes, margin + 15, yPosition);
+                    yPosition += notes.length * 4 + 3;
+                }
+
+                yPosition += 3;
+            });
 
             pdf.save(`${characterName || 'character'}-crochet-pattern.pdf`);
         } catch (error) {
