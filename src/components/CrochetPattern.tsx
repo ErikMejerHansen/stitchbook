@@ -1,6 +1,8 @@
 import React from 'react';
 import { Category } from '../types';
 import { getPattern, Pattern } from '../patterns';
+import jsPDF from 'jspdf';
+import html2canvas from 'html2canvas';
 
 // Import images statically so Parcel can bundle them
 const STEP_IMAGES: Record<string, string> = {
@@ -24,6 +26,70 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
         const p = getPattern(cat.name, sel);
         return { category: cat.name, value: sel, pattern: p };
     });
+
+    const handleDownloadPDF = async () => {
+        const element = document.querySelector('.pattern-preview') as HTMLElement;
+        if (!element) return;
+
+        try {
+            const canvas = await html2canvas(element, {
+                scale: 1.5,
+                useCORS: true,
+                logging: false,
+            });
+
+            const imgData = canvas.toDataURL('image/jpeg', 0.85);
+            const pdf = new jsPDF('p', 'mm', 'a4');
+
+            const pdfWidth = pdf.internal.pageSize.getWidth();
+            const pdfHeight = pdf.internal.pageSize.getHeight();
+            const margin = 10;
+            const contentWidth = pdfWidth - (2 * margin);
+
+            const imgWidth = canvas.width;
+            const imgHeight = canvas.height;
+            const ratio = contentWidth / imgWidth;
+            const scaledHeight = imgHeight * ratio;
+
+            let yPosition = margin;
+            let remainingHeight = scaledHeight;
+            let sourceY = 0;
+
+            while (remainingHeight > 0) {
+                const pageContentHeight = pdfHeight - (2 * margin);
+                const heightToAdd = Math.min(remainingHeight, pageContentHeight);
+
+                // Calculate the source height in original image pixels
+                const sourceHeight = heightToAdd / ratio;
+
+                // Create a temporary canvas for this page's content
+                const pageCanvas = document.createElement('canvas');
+                pageCanvas.width = imgWidth;
+                pageCanvas.height = sourceHeight;
+                const pageCtx = pageCanvas.getContext('2d');
+
+                if (pageCtx) {
+                    pageCtx.drawImage(canvas, 0, sourceY, imgWidth, sourceHeight, 0, 0, imgWidth, sourceHeight);
+                    const pageImgData = pageCanvas.toDataURL('image/jpeg', 0.85);
+
+                    pdf.addImage(pageImgData, 'JPEG', margin, yPosition, contentWidth, heightToAdd);
+                }
+
+                remainingHeight -= heightToAdd;
+                sourceY += sourceHeight;
+
+                if (remainingHeight > 0) {
+                    pdf.addPage();
+                    yPosition = margin;
+                }
+            }
+
+            pdf.save(`${characterName || 'character'}-crochet-pattern.pdf`);
+        } catch (error) {
+            console.error('Error generating PDF:', error);
+            alert('Failed to generate PDF. Please try again.');
+        }
+    };
 
     // (combined plain-text pattern removed)
 
@@ -98,6 +164,9 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
 
             <div className="pattern-actions">
                 <button onClick={onBack} className="generate-button">Back to Builder</button>
+                <button onClick={handleDownloadPDF} className="generate-button" style={{ marginLeft: '1rem' }}>
+                    Download PDF
+                </button>
             </div>
         </div>
     );
