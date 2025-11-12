@@ -36,7 +36,7 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
                 <div className="warning-box">
                     <h3 className="warning-heading">⚠️ Pattern Testing Notice</h3>
                     <p>These patterns have not been thoroughly tested! If you find an issue, I'd love to hear from you.</p>
-                    <p>You can contact me at: <a href="mailto:this_pattern_is_wrong@adventurersstitchbook.quest">this_pattern_is_wrong@adventurersstitchbook.quest</a></p>
+                    <p>You can contact me at: <a href="mailto:info@adventurersstitchbook.quest">this_pattern_is_wrong@adventurersstitchbook.quest</a></p>
                     <p>(Also: Sorry!)</p>
                 </div>
 
