@@ -49,8 +49,8 @@ body {
   /* Use the Cinzel Decorative regular for body text (400). If you prefer a
      more readable body font, switch this back to Eagle Lake or similar. */
   font-family: 'Cinzel Decorative', 'Eagle Lake', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
-  /* subtle gradient background */
-  background: linear-gradient(135deg, #f5f0e8 0%, #e8dfd0 100%);
+  /* subtle gradient background that covers entire page */
+  background: linear-gradient(135deg, #f5f0e8 0%, #e8dfd0 100%) fixed;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
