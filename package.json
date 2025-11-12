@@ -12,8 +12,10 @@
     "react-dom": "^19.1.0"
   },
   "devDependencies": {
+    "@parcel/optimizer-image": "^2.16.1",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "parcel": "^2.14.0"
+    "parcel": "^2.14.0",
+    "sharp": "^0.34.5"
   }
 }

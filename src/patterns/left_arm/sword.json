@@ -3,7 +3,8 @@
     "description": "A sword for the left arm",
     "stitches": [
         {
-            "step": "Blade R1: ch13, turn, sc2, hdc"
+            "step": "Blade R1: ch13, turn, sc2, hdc",
+            "image": "sword.png"
         },
         {
             "step": "R2: ch13, turn, sc2, hdc"
