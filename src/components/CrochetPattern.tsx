@@ -44,6 +44,10 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
                     <h3 className="pattern-heading">Materials & Notes</h3>
                     <p>I use a <strong>2.5 mm hook</strong> and the <strong>cheapest 8/4 cotton yarn</strong> I can find.</p>
                     <p>The pattern does not define specific color choices - pick the yarn you have and colors you like!</p>
+                    <h3 className="pattern-heading">Magnets</h3>
+                    <p>I use magnets in these patterns for securing pieces together and allowing for adjustable positioning on the character and to allow for changing the equipment the character wields.</p>
+                    <p>I'm using 4x1 mm disc magnets, available from various online retailers, but you can also just sew the pieces on.</p>
+                    <p><strong>Safety warning:</strong> Using magnets means that these are not suitable as toys for small children!</p>
                 </div>
 
                 {sections.map((s) => (
