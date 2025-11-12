@@ -1,17 +1,83 @@
 {
-    "title": "Chain",
-    "description": "Simple chain mail torso",
+    "title": "Chain Mail",
+    "description": "Chain mail torso with pauldrons and arms",
     "stitches": [
         {
-            "step": "Ch 30"
+            "step": "Torso R1: ch22, form ring, sc1"
         },
         {
-            "step": "Row 1: sc across"
+            "step": "R2: *{ch2, skip 2, slst}*"
         },
         {
-            "step": "Row 2-20: repeat Row 1",
+            "step": "R3: *{ch2, skip 2, BLO slst}*"
+        },
+        {
+            "step": "R4: *{ch2, skip 2, BLO slst}*"
+        },
+        {
+            "step": "R5: *{ch2, skip 2, BLO slst}*"
+        },
+        {
+            "step": "R6: *{ch2, skip 2, BLO slst}*"
+        },
+        {
+            "step": "R7: *{ch2, skip 2, BLO slst}*",
             "image": "human_torso_mail.jpg"
+        },
+        {
+            "step": "Pauldrons"
+        },
+        {
+            "step": "R1: Reattach at R4"
+        },
+        {
+            "step": "R2: *inc*x3, ch1, turn"
+        },
+        {
+            "step": "R3: Sc6, ch1, turn"
+        },
+        {
+            "step": "R4: Sc6, leave tail"
+        },
+        {
+            "step": "R5: Reattach at R10"
+        },
+        {
+            "step": "R6: *inc*x3, ch1, turn"
+        },
+        {
+            "step": "R7: Sc6, ch1, turn"
+        },
+        {
+            "step": "R8: Sc6, leave tail"
+        },
+        {
+            "step": "Assembly: Sew arms in place under pauldrons, sew pauldrons to arms to form them"
+        },
+        {
+            "step": "Arms (make 2)"
+        },
+        {
+            "step": "R1: Magic ring: 6sc"
+        },
+        {
+            "step": "R2: sc around"
+        },
+        {
+            "step": "R3: sc around"
+        },
+        {
+            "step": "R4: sc around"
+        },
+        {
+            "step": "R5: sc around"
+        },
+        {
+            "step": "R6: sc around, insert magnet (I use small 3x1 mm disk magnets. Go bigger if you are using a larger hook or tend to do loose crochets)"
+        },
+        {
+            "step": "R7: close off"
         }
     ],
-    "notes": "PLACEHOLDER PATTERN: This is a basic template and should be refined for actual use. Make length as desired."
+    "notes": "BLO = Back Loop Only. The chain mail texture is created by working in the back loops only."
 }
