@@ -3,11 +3,11 @@
     "description": "A sword for the right arm",
     "stitches": [
         {
-            "step": "Blade R1: ch13, turn, sc2, hdc",
+            "step": "Blade R1: ch13, turn, sc2, hdc10",
             "image": "sword.png"
         },
         {
-            "step": "R2: ch13, turn, sc2, hdc"
+            "step": "R2: ch13, turn, sc2, hdc10"
         },
         {
             "step": "R3: Fold and sc together"
@@ -26,6 +26,9 @@
         },
         {
             "step": "R4: Fold lengthwise, sc together, insert magnet halfway"
+        },
+        {
+            "step": "R5: Finish off"
         },
         {
             "step": "Grip R1: MR4"
