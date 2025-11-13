@@ -99,7 +99,7 @@ export default function CardBuilder({ categories, characterName, onCharacterName
                                 <img
                                     src={previewImageUrl}
                                     alt="Your finished character preview"
-                                    style={{ maxWidth: '100%', height: 'auto', borderRadius: '8px' }}
+                                    style={{ maxWidth: '300px', width: '100%', height: 'auto', borderRadius: '8px' }}
                                 />
                             ) : (
                                 <div style={{
