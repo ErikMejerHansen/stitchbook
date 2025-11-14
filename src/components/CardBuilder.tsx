@@ -96,11 +96,19 @@ export default function CardBuilder({ categories, characterName, onCharacterName
                             const previewImageUrl = PREVIEW_IMAGES[previewKey];
 
                             return previewImageUrl ? (
-                                <img
-                                    src={previewImageUrl}
-                                    alt="Your finished character preview"
-                                    style={{ maxWidth: '300px', width: '100%', height: 'auto', borderRadius: '8px' }}
-                                />
+                                <div style={{
+                                    display: 'inline-block',
+                                    padding: '1rem',
+                                    background: 'rgba(255, 255, 255, 0.6)',
+                                    borderRadius: '12px',
+                                    boxShadow: '0 2px 8px rgba(0, 0, 0, 0.08)'
+                                }}>
+                                    <img
+                                        src={previewImageUrl}
+                                        alt="Your finished character preview"
+                                        style={{ maxWidth: '300px', width: '100%', height: 'auto', borderRadius: '8px', display: 'block' }}
+                                    />
+                                </div>
                             ) : (
                                 <div style={{
                                     padding: '2rem',
