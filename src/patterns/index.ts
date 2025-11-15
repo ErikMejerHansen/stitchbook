@@ -41,7 +41,7 @@ const PATTERNS: Record<string, Pattern> = {
 
 export function getPattern(category: string, value: string, race?: string): Pattern | null {
     const cat = category.toLowerCase().replace(/\s+/g, '_');
-    
+
     // For torso and legs, check race-specific patterns first
     if ((cat === 'torso' || cat === 'legs') && race) {
         const raceSpecificKey = `${cat}/${race.toLowerCase()}/${value}`;
@@ -49,7 +49,7 @@ export function getPattern(category: string, value: string, race?: string): Patt
             return PATTERNS[raceSpecificKey];
         }
     }
-    
+
     // Fallback to regular pattern lookup
     const key = `${cat}/${value}`;
     return PATTERNS[key] ?? null;
