@@ -96,3 +96,15 @@ npm run build  # Production build to dist/
 
 ## Testing Status
 Patterns are untested - warning displayed in UI. Contact form: info@adventurersstitchbook.quest
+
+
+# Crochet Pattern Notation Guide
+- FLO: Front Loop Only
+- BLO: Back Loop Only
+- inc: Increase (2 sc in same stitch)
+- dec: Decrease (invisible decrease)
+- MR6: Magic Ring with 6 stitches
+- sc: Single Crochet
+- ch: Chain
+
+Use these abbreviations in pattern notes for clarity. Do not use "loops" in plural form; use "loop" instead.
