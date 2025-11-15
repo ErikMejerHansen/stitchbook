@@ -1,7 +1,7 @@
 import race_human from './race/human.json';
-import torso_cloak from './torso/cloak.json';
-import torso_chain_mail from './torso/chain.json';
-import legs_low_boots from './legs/boots.json';
+import torso_cloak from './torso/human/cloak.json';
+import torso_chain_mail from './torso/human/chain.json';
+import legs_low_boots from './legs/human/boots.json';
 import left_arm_sword from './left_arm/sword.json';
 import left_arm_shield from './left_arm/shield.json';
 import right_arm_sword from './right_arm/sword.json';
@@ -23,9 +23,9 @@ export type Pattern = {
 
 const PATTERNS: Record<string, Pattern> = {
     'race/human': race_human as any,
-    'torso/cloak': torso_cloak as any,
-    'torso/mail': torso_chain_mail as any,
-    'legs/boots': legs_low_boots as any,
+    'torso/human/cloak': torso_cloak as any,
+    'torso/human/mail': torso_chain_mail as any,
+    'legs/human/boots': legs_low_boots as any,
     'left_arm/sword': left_arm_sword as any,
     'left_arm/shield': left_arm_shield as any,
     'right_arm/sword': right_arm_sword as any,
@@ -39,8 +39,18 @@ const PATTERNS: Record<string, Pattern> = {
     'facial_hair/mustache': facial_hair_mustache as any,
 };
 
-export function getPattern(category: string, value: string): Pattern | null {
+export function getPattern(category: string, value: string, race?: string): Pattern | null {
     const cat = category.toLowerCase().replace(/\s+/g, '_');
+    
+    // For torso and legs, check race-specific patterns first
+    if ((cat === 'torso' || cat === 'legs') && race) {
+        const raceSpecificKey = `${cat}/${race.toLowerCase()}/${value}`;
+        if (PATTERNS[raceSpecificKey]) {
+            return PATTERNS[raceSpecificKey];
+        }
+    }
+    
+    // Fallback to regular pattern lookup
     const key = `${cat}/${value}`;
     return PATTERNS[key] ?? null;
 }

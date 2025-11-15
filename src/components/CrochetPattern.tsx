@@ -22,11 +22,14 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
     const [keepAwake, setKeepAwake] = useState(false);
     const [wakeLock, setWakeLock] = useState<WakeLockSentinel | null>(null);
 
+    // Get the selected race for race-specific patterns
+    const selectedRace = selectedOptions['Race'];
+
     // Build an array of pattern sections based on selected options
     const sections: Array<{ category: string; value: string; pattern: Pattern | null }> = categories.map(cat => {
         const sel = selectedOptions[cat.name];
         if (!sel) return { category: cat.name, value: '', pattern: null };
-        const p = getPattern(cat.name, sel);
+        const p = getPattern(cat.name, sel, selectedRace);
         return { category: cat.name, value: sel, pattern: p };
     });
 
