@@ -1,0 +1,31 @@
+{
+    "title": "Plate Sabatons",
+    "description": "Dwarf steel plate boots",
+    "stitches": [
+        {
+            "step": "Make 2"
+        },
+        {
+            "step": "R1: Start in steel, Ch4"
+        },
+        {
+            "step": "R2: Turn, sc2, inc"
+        },
+        {
+            "step": "R3: Other side, sc2, inc, place round marker in last stitch"
+        },
+        {
+            "step": "R4: FLO sc around"
+        },
+        {
+            "step": "R5: Sc around"
+        },
+        {
+            "step": "R6: 3sc, dec, 3sc"
+        },
+        {
+            "step": "Sew to bottom of torso"
+        }
+    ],
+    "notes": "Ch = chain\nsc = single crochet\ninc = increase (2sc in same stitch)\ndec = decrease (invisible decrease)\nFLO = front loop only"
+}

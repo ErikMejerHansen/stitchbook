@@ -83,7 +83,7 @@ export function App() {
       name: 'Legs',
       options: [
         { label: 'Boots', value: 'boots', enabled: true },
-        { label: 'Mail', value: 'mail' },
+        { label: 'Sabatons', value: 'sabatons', enabled: true },
         { label: 'Bare Feet', value: 'bare_feet' },
       ],
     },
