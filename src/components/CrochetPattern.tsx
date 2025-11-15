@@ -254,15 +254,15 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
         <div className="crochet-pattern">
             <header className="app-header">
                 <h1>Crochet Pattern: {characterName}</h1>
-                <div style={{ 
+                <div style={{
                     marginTop: '1rem',
                     display: 'flex',
                     justifyContent: 'center'
                 }} className="no-print">
-                    <label style={{ 
-                        display: 'inline-flex', 
-                        alignItems: 'center', 
-                        gap: '0.75rem', 
+                    <label style={{
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        gap: '0.75rem',
                         cursor: 'pointer',
                         fontSize: '0.95rem',
                         padding: '0.5rem 1rem',
@@ -280,11 +280,11 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
                             transition: 'background 0.3s ease',
                             cursor: 'pointer'
                         }}>
-                            <input 
-                                type="checkbox" 
+                            <input
+                                type="checkbox"
                                 checked={keepAwake}
                                 onChange={(e) => setKeepAwake(e.target.checked)}
-                                style={{ 
+                                style={{
                                     opacity: 0,
                                     width: 0,
                                     height: 0,
