@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { Category } from '../types';
 import { getPattern, Pattern } from '../patterns';
 import jsPDF from 'jspdf';
@@ -19,6 +19,9 @@ type Props = {
 };
 
 export default function CrochetPattern({ categories, selectedOptions, characterName, onBack }: Props) {
+    const [keepAwake, setKeepAwake] = useState(false);
+    const [wakeLock, setWakeLock] = useState<WakeLockSentinel | null>(null);
+
     // Build an array of pattern sections based on selected options
     const sections: Array<{ category: string; value: string; pattern: Pattern | null }> = categories.map(cat => {
         const sel = selectedOptions[cat.name];
@@ -26,6 +29,40 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
         const p = getPattern(cat.name, sel);
         return { category: cat.name, value: sel, pattern: p };
     });
+
+    // Handle wake lock
+    useEffect(() => {
+        const requestWakeLock = async () => {
+            try {
+                if ('wakeLock' in navigator && keepAwake) {
+                    const lock = await navigator.wakeLock.request('screen');
+                    setWakeLock(lock);
+                    console.log('Screen Wake Lock activated');
+                }
+            } catch (err) {
+                console.error('Wake Lock error:', err);
+            }
+        };
+
+        const releaseWakeLock = async () => {
+            if (wakeLock) {
+                await wakeLock.release();
+                setWakeLock(null);
+                console.log('Screen Wake Lock released');
+            }
+        };
+
+        if (keepAwake) {
+            requestWakeLock();
+        } else {
+            releaseWakeLock();
+        }
+
+        // Cleanup on unmount
+        return () => {
+            releaseWakeLock();
+        };
+    }, [keepAwake]);
 
     const handleDownloadPDF = async () => {
         try {
@@ -217,6 +254,57 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
         <div className="crochet-pattern">
             <header className="app-header">
                 <h1>Crochet Pattern: {characterName}</h1>
+                <div style={{ 
+                    marginTop: '1rem',
+                    display: 'flex',
+                    justifyContent: 'center'
+                }} className="no-print">
+                    <label style={{ 
+                        display: 'inline-flex', 
+                        alignItems: 'center', 
+                        gap: '0.75rem', 
+                        cursor: 'pointer',
+                        fontSize: '0.95rem',
+                        padding: '0.5rem 1rem',
+                        background: 'rgba(255, 255, 255, 0.7)',
+                        borderRadius: '8px',
+                        userSelect: 'none'
+                    }}>
+                        <span>Keep Screen Awake</span>
+                        <div style={{
+                            position: 'relative',
+                            width: '44px',
+                            height: '24px',
+                            background: keepAwake ? 'rgb(183, 82, 45)' : '#ccc',
+                            borderRadius: '12px',
+                            transition: 'background 0.3s ease',
+                            cursor: 'pointer'
+                        }}>
+                            <input 
+                                type="checkbox" 
+                                checked={keepAwake}
+                                onChange={(e) => setKeepAwake(e.target.checked)}
+                                style={{ 
+                                    opacity: 0,
+                                    width: 0,
+                                    height: 0,
+                                    position: 'absolute'
+                                }}
+                            />
+                            <div style={{
+                                position: 'absolute',
+                                top: '2px',
+                                left: keepAwake ? '22px' : '2px',
+                                width: '20px',
+                                height: '20px',
+                                background: 'white',
+                                borderRadius: '50%',
+                                transition: 'left 0.3s ease',
+                                boxShadow: '0 2px 4px rgba(0,0,0,0.2)'
+                            }} />
+                        </div>
+                    </label>
+                </div>
             </header>
 
             <div className="preview pattern-preview">
