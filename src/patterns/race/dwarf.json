@@ -1,0 +1,94 @@
+{
+    "title": "Dwarf",
+    "description": "Dwarf head and torso with stocky proportions",
+    "stitches": [
+        {
+            "step": "Head R1: MR6"
+        },
+        {
+            "step": "R2: *inc*"
+        },
+        {
+            "step": "R3: *1sc, inc*"
+        },
+        {
+            "step": "R4: *2sc, inc*"
+        },
+        {
+            "step": "R5: *3sc, inc*"
+        },
+        {
+            "step": "R6: 14sc, inc, inc, 14sc"
+        },
+        {
+            "step": "R7: sc around"
+        },
+        {
+            "step": "R8: sc around"
+        },
+        {
+            "step": "R9: sc around, mark stitch 15 and 19"
+        },
+        {
+            "step": "R10: 10sc, inc, 1sc, inc, 1sc, inc, 2sc, inc, 1sc, inc, 1sc, inc, 10sc"
+        },
+        {
+            "step": "R11: sc around"
+        },
+        {
+            "step": "R12: sc around"
+        },
+        {
+            "step": "R13: sc around"
+        },
+        {
+            "step": "R14: 10sc, dec, 1sc, dec, 1sc, dec, 4sc, dec, 1sc, dec, 1sc, dec, 8sc"
+        },
+        {
+            "step": "R15: 4sc, *dec*x6, 4sc, *dec*x6"
+        },
+        {
+            "step": "R16: sc around"
+        },
+        {
+            "step": "R17: Add eyes, fill"
+        },
+        {
+            "step": "Optional: Embroider eyelashes"
+        },
+        {
+            "step": "Optional: Embroider scar"
+        },
+        {
+            "step": "Torso R18: Change to torso color, FLO: *1sc, inc*"
+        },
+        {
+            "step": "R19: *BLO 2sc, BLO inc*"
+        },
+        {
+            "step": "R20: sc2, inc, inc, sc2, inc, inc, sc12, inc, inc, sc2, inc, inc, sc15"
+        },
+        {
+            "step": "R21: sc around"
+        },
+        {
+            "step": "R22: *2sc, dec*"
+        },
+        {
+            "step": "R23: sc around"
+        },
+        {
+            "step": "R24: *FLO sc1, FLO dec*"
+        },
+        {
+            "step": "R25: dec around"
+        },
+        {
+            "step": "R26: dec around"
+        },
+        {
+            "step": "R27: Sew shut, close off"
+        }
+    ],
+    "notes": "MR6 = Magic Ring with 6 stitches\nsc = single crochet\ninc = increase (2sc in same stitch)\ndec = decrease \nFLO = front loop only\nBLO = back loop only"
+}

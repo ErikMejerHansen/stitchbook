@@ -51,7 +51,7 @@ export function App() {
         { label: 'Human', value: 'human', enabled: true },
         { label: 'Elf', value: 'elf' },
         { label: 'Halfling', value: 'halfling' },
-        { label: 'Dwarf', value: 'dwarf' },
+        { label: 'Dwarf', value: 'dwarf', enabled: true },
       ],
     },
     {
