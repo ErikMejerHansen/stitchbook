@@ -1,0 +1,139 @@
+{
+    "title": "Dwarf Plate Armor",
+    "description": "Multi-piece plate armor with gorget, pauldrons, and arms",
+    "stitches": [
+        {
+            "step": "Note: The plate armor is made up of several separate pieces. You may want to label them until ready for assembly. Leave long tails to attach labels to and only finish off the pieces just before assembly."
+        },
+        {
+            "step": "=== Back Piece ==="
+        },
+        {
+            "step": "R1: Ch16, turn"
+        },
+        {
+            "step": "R2: Ch1, inc, inc, sc5, inc, sc5, inc, inc, turn"
+        },
+        {
+            "step": "R3: Ch1, inc, inc, sc16, inc, inc, turn"
+        },
+        {
+            "step": "R4: Ch1, sc24, turn"
+        },
+        {
+            "step": "R5: Ch1, dec, dec, dec, dec, 8sc, dec, dec, dec, dec, turn"
+        },
+        {
+            "step": "R6: Ch1, sc16, finish off"
+        },
+        {
+            "step": "=== Front Piece ==="
+        },
+        {
+            "step": "R1: Ch14, turn"
+        },
+        {
+            "step": "R2: Ch1, inc, inc, sc10, inc, inc, turn"
+        },
+        {
+            "step": "R3: Ch1, inc, inc, sc14, inc, inc, turn"
+        },
+        {
+            "step": "R4: Ch1, sc24, turn"
+        },
+        {
+            "step": "R5: Ch1, dec, dec, dec, dec, 6sc, dec, dec, dec, dec, turn"
+        },
+        {
+            "step": "R6: Ch1, sc14, finish off"
+        },
+        {
+            "step": "=== Gorget ==="
+        },
+        {
+            "step": "R1: Ch14, turn"
+        },
+        {
+            "step": "R2: Ch1, sc14, turn"
+        },
+        {
+            "step": "R3: Ch1, sc3, hdc, sc2, dc, dc, sc2, hdc, sc3"
+        },
+        {
+            "step": "Attach trim color, sc across bottom"
+        },
+        {
+            "step": "=== Front Overlay Piece ==="
+        },
+        {
+            "step": "R1: Ch14, turn"
+        },
+        {
+            "step": "R2: Ch1, sc6, dc, dc, sc6, turn"
+        },
+        {
+            "step": "R3: Ch1, sc4, hdc, dc, tr, tr, dc, hdc, sc4"
+        },
+        {
+            "step": "=== Assembly ==="
+        },
+        {
+            "step": "Sew the front overlay piece to the front piece. Sew the top of the front overlay piece to the top of the front piece"
+        },
+        {
+            "step": "Sew the gorget to the front overlay piece. Sew the bottom of the gorget to the top of the front overlay piece"
+        },
+        {
+            "step": "Sew the back and front pieces together"
+        },
+        {
+            "step": "=== Arms ==="
+        },
+        {
+            "step": "R1: Magic ring: 6sc"
+        },
+        {
+            "step": "R2: Sc around"
+        },
+        {
+            "step": "R3: Sc around"
+        },
+        {
+            "step": "R4: Sc around"
+        },
+        {
+            "step": "R5: Sc around"
+        },
+        {
+            "step": "R6: Sc around, insert magnet (I use small 3x1mm disk magnets. Go bigger if you are using a larger hook or tend to do loose crochets)"
+        },
+        {
+            "step": "=== Pauldrons ==="
+        },
+        {
+            "step": "Make two - one on each side. Attach just behind gorget"
+        },
+        {
+            "step": "R1: *inc*x3, turn"
+        },
+        {
+            "step": "R2: Ch1, sc6, turn"
+        },
+        {
+            "step": "R3: Ch1, sc6, turn"
+        },
+        {
+            "step": "R4: Ch1, sc6, turn"
+        },
+        {
+            "step": "Change to trim color, ch1, sc6, finish off"
+        },
+        {
+            "step": "Sew arms in place under pauldrons"
+        },
+        {
+            "step": "Optionally sew pauldrons to arms to form them"
+        }
+    ],
+    "notes": "Ch = chain\nsc = single crochet\nhdc = half double crochet\ndc = double crochet\ntr = treble crochet\ninc = increase (2sc in same stitch)\ndec = decrease (invisible decrease)"
+}
