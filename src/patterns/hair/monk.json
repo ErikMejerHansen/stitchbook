@@ -1,0 +1,28 @@
+{
+    "title": "The Monk",
+    "description": "Ring of hair locks around the head",
+    "stitches": [
+        {
+            "step": "Note: We'll crochet the locks of hair as a long string and then turn it into a ring in the end"
+        },
+        {
+            "step": "R1-12: Ch6, turn, from second stitch from the needle, *hdc*x5"
+        },
+        {
+            "step": "You're now back at the beginning of your chain. Start a new lock of hair using the pattern above. Repeat until you have 12 locks of hair"
+        },
+        {
+            "step": "R13: Crochet back along the chain. Do 2sc in each lock of hair"
+        },
+        {
+            "step": "Form a ring and sc across the gap to connect the ring"
+        },
+        {
+            "step": "Finish off, leave tail for sewing"
+        },
+        {
+            "step": "Attach to head"
+        }
+    ],
+    "notes": "Ch = chain\nsc = single crochet\nhdc = half double crochet"
+}

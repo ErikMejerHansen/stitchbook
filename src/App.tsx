@@ -60,6 +60,7 @@ export function App() {
         { label: 'Bald', value: 'bald', enabled: true },
         { label: 'Short', value: 'short' },
         { label: 'Long', value: 'long' },
+        { label: 'Monk', value: 'monk', enabled: true },
       ],
     },
     {
