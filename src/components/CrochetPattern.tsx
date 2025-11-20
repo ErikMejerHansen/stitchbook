@@ -152,14 +152,14 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
 
                 checkAddPage(15);
                 pdf.setFont('helvetica', 'bold');
-                pdf.setFontSize(12);
+                pdf.setFontSize(14);
                 pdf.text(section.category.toUpperCase(), margin, yPosition);
-                yPosition += 6;
+                yPosition += 8;
 
                 pdf.setFont('helvetica', 'bold');
-                pdf.setFontSize(10);
+                pdf.setFontSize(11);
                 pdf.text(section.pattern.title, margin, yPosition);
-                yPosition += 5;
+                yPosition += 6;
 
                 if (section.pattern.description) {
                     pdf.setFont('helvetica', 'italic');
@@ -345,14 +345,28 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
 
                 {sections.map((s) => (
                     <section key={s.category} className="pattern-section">
-                        <h3 className="pattern-heading">{s.category}</h3>
+                        <h2 style={{
+                            fontSize: '1.8em',
+                            fontWeight: 'bold',
+                            color: '#5d4e37',
+                            marginTop: '2em',
+                            marginBottom: '0.5em',
+                            textTransform: 'uppercase',
+                            letterSpacing: '0.05em'
+                        }}>{s.category}</h2>
                         {!s.value ? (
                             <div className="preview-empty">No selection</div>
                         ) : !s.pattern ? (
                             <div className="preview-empty">Pattern not available for '{s.value}'</div>
                         ) : (
                             <div className="pattern-content">
-                                <div className="pattern-title">{s.pattern.title}</div>
+                                <h3 style={{
+                                    fontSize: '1.4em',
+                                    fontWeight: 'bold',
+                                    color: '#5d4e37',
+                                    marginTop: '0.5em',
+                                    marginBottom: '0.3em'
+                                }}>{s.pattern.title}</h3>
                                 {s.pattern.description && <div className="pattern-description">{s.pattern.description}</div>}
                                 {s.pattern.stitches && s.pattern.stitches.length > 0 && (
                                     <ol className="pattern-steps">
@@ -369,9 +383,9 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
                                                         marginBottom: '0.5em'
                                                     }}>
                                                         <h4 style={{
-                                                            fontSize: '1.1em',
+                                                            fontSize: '1.15em',
                                                             fontWeight: 'bold',
-                                                            color: '#5d4e37',
+                                                            color: '#6b5d4f',
                                                             margin: 0
                                                         }}>
                                                             {subsectionMatch[1]}
