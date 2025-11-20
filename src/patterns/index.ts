@@ -21,7 +21,7 @@ import facial_hair_mustache from './facial_hair/mustache.json';
 export type Pattern = {
     title: string;
     description?: string;
-    stitches?: Array<{ step: string; image?: string }>;
+    stitches?: Array<{ step: string; image?: string; subsection?: string }>;
     notes?: string;
 };
 

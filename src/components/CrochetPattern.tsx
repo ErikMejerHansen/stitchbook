@@ -176,6 +176,21 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
 
                     for (let index = 0; index < section.pattern.stitches.length; index++) {
                         const stitch = section.pattern.stitches[index];
+                        
+                        // Check if this is a subsection header
+                        const subsectionMatch = stitch.step.match(/^===\s*(.+?)\s*===$/);
+                        
+                        if (subsectionMatch) {
+                            checkAddPage(8);
+                            pdf.setFont('helvetica', 'bold');
+                            pdf.setFontSize(10);
+                            pdf.text(subsectionMatch[1], margin + 2, yPosition);
+                            yPosition += 6;
+                            pdf.setFont('helvetica', 'normal');
+                            pdf.setFontSize(9);
+                            continue;
+                        }
+                        
                         const hasImage = stitch.image && STEP_IMAGES[stitch.image];
 
                         // Check space needed for text + optional image
@@ -342,6 +357,29 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
                                 {s.pattern.stitches && s.pattern.stitches.length > 0 && (
                                     <ol className="pattern-steps">
                                         {s.pattern.stitches.map((st, i) => {
+                                            // Check if this is a subsection header (format: "=== Title ===")
+                                            const subsectionMatch = st.step.match(/^===\s*(.+?)\s*===$/);
+                                            
+                                            if (subsectionMatch) {
+                                                return (
+                                                    <li key={i} className="pattern-subsection" style={{ 
+                                                        listStyle: 'none',
+                                                        marginLeft: '-2em',
+                                                        marginTop: '1.5em',
+                                                        marginBottom: '0.5em'
+                                                    }}>
+                                                        <h4 style={{
+                                                            fontSize: '1.1em',
+                                                            fontWeight: 'bold',
+                                                            color: '#5d4e37',
+                                                            margin: 0
+                                                        }}>
+                                                            {subsectionMatch[1]}
+                                                        </h4>
+                                                    </li>
+                                                );
+                                            }
+
                                             const imageUrl = st.image ? STEP_IMAGES[st.image] : null;
 
                                             return (
