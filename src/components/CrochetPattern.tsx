@@ -345,10 +345,9 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
 
                 {sections.map((s) => (
                     <section key={s.category} className="pattern-section">
-                        <h2 style={{
+                        <h2 className="pattern-heading" style={{
                             fontSize: '1.8em',
                             fontWeight: 'bold',
-                            color: '#5d4e37',
                             marginTop: '2em',
                             marginBottom: '0.5em',
                             textTransform: 'uppercase',
