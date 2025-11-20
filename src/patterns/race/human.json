@@ -1,7 +1,10 @@
 {
     "title": "Human",
-    "description": "Human head",
+    "description": "Human head and torso with balanced proportions",
     "stitches": [
+        {
+            "step": "=== Head ==="
+        },
         {
             "step": "R1: MR6"
         },
@@ -27,7 +30,7 @@
             "step": "R8: sc around"
         },
         {
-            "step": "R9: sc around, MARK EYES"
+            "step": "R9: sc around, mark stitch 15 and 19"
         },
         {
             "step": "R10: 10sc, inc, 1sc, inc, 1sc, inc, 2sc, inc, 1sc, inc, 1sc, inc, 10sc"
@@ -60,7 +63,10 @@
             "step": "Optional: Embroider scar"
         },
         {
-            "step": "R17: Change to Torso color, FLO: *6sc, inc*"
+            "step": "=== Torso ==="
+        },
+        {
+            "step": "R17: Change to torso color, FLO: *6sc, inc*"
         },
         {
             "step": "R18: *7sc, inc*"

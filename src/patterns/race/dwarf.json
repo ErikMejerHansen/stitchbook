@@ -3,7 +3,10 @@
     "description": "Dwarf head and torso with stocky proportions",
     "stitches": [
         {
-            "step": "Head R1: MR6"
+            "step": "=== Head ==="
+        },
+        {
+            "step": "R1: MR6"
         },
         {
             "step": "R2: *inc*"
@@ -60,7 +63,10 @@
             "step": "Optional: Embroider scar"
         },
         {
-            "step": "Torso R18: Change to torso color, FLO: *1sc, inc*"
+            "step": "=== Torso ==="
+        },
+        {
+            "step": "R18: Change to torso color, FLO: *1sc, inc*"
         },
         {
             "step": "R19: *BLO 2sc, BLO inc*"
