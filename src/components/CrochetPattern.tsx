@@ -176,10 +176,10 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
 
                     for (let index = 0; index < section.pattern.stitches.length; index++) {
                         const stitch = section.pattern.stitches[index];
-                        
+
                         // Check if this is a subsection header
                         const subsectionMatch = stitch.step.match(/^===\s*(.+?)\s*===$/);
-                        
+
                         if (subsectionMatch) {
                             checkAddPage(8);
                             pdf.setFont('helvetica', 'bold');
@@ -190,7 +190,7 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
                             pdf.setFontSize(9);
                             continue;
                         }
-                        
+
                         const hasImage = stitch.image && STEP_IMAGES[stitch.image];
 
                         // Check space needed for text + optional image
@@ -359,10 +359,10 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
                                         {s.pattern.stitches.map((st, i) => {
                                             // Check if this is a subsection header (format: "=== Title ===")
                                             const subsectionMatch = st.step.match(/^===\s*(.+?)\s*===$/);
-                                            
+
                                             if (subsectionMatch) {
                                                 return (
-                                                    <li key={i} className="pattern-subsection" style={{ 
+                                                    <li key={i} className="pattern-subsection" style={{
                                                         listStyle: 'none',
                                                         marginLeft: '-2em',
                                                         marginTop: '1.5em',
