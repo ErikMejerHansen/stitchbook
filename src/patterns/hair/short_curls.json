@@ -1,0 +1,70 @@
+{
+    "title": "Short Curls",
+    "description": "Curly hair with optional ponytail or braid",
+    "stitches": [
+        {
+            "step": "Note: We'll crochet the locks of hair as a long string and then turn it into a ring in the end"
+        },
+        {
+            "step": "=== Base Ring ==="
+        },
+        {
+            "step": "R1: Make 16 locks of hair: Ch4, turn, sc3"
+        },
+        {
+            "step": "You're now back at the beginning of your chain. Start a new lock of hair using the pattern above. Repeat until you have 16 locks of hair"
+        },
+        {
+            "step": "Create three long locks: Ch20, turn, sc19 for a ponytail otherwise create an additional three short locks as above"
+        },
+        {
+            "step": "R2: Crochet back along the chain. Do 2sc in each lock of hair"
+        },
+        {
+            "step": "R3: Form a ring and sc across the gap to connect the ring. Be careful not to twist the strand"
+        },
+        {
+            "step": "R4: Mark the last sc"
+        },
+        {
+            "step": "=== Curls ==="
+        },
+        {
+            "step": "R1: Sc around"
+        },
+        {
+            "step": "R2: Add another round of hair locks: *slst, ch4, turn, hdc3, skip 1*"
+        },
+        {
+            "step": "R3: Sc around, 2 stitches between each hair lock"
+        },
+        {
+            "step": "R4: Add another round of hair locks: *slst, ch4, turn, sc3, skip 1*"
+        },
+        {
+            "step": "R5: Sc around, 1 stitch in each hair lock"
+        },
+        {
+            "step": "R6: Add another round of hair locks: *slst, ch4, turn, sc3, skip 1*"
+        },
+        {
+            "step": "R7: Sc around, 1 stitch in each hair lock"
+        },
+        {
+            "step": "R8: Add another round of hair locks: *slst, ch4, turn, sc3, skip 1*"
+        },
+        {
+            "step": "R9: Sew shut"
+        },
+        {
+            "step": "=== Assembly ==="
+        },
+        {
+            "step": "Optional: If you made three longer locks of hair you can braid them together"
+        },
+        {
+            "step": "Sew to head. Angle the hair so that it is lower in the back"
+        }
+    ],
+    "notes": "Ch = chain\nsc = single crochet\nslst = slip stitch"
+}

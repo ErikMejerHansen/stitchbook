@@ -15,6 +15,7 @@ import hair_bald from './hair/bald.json';
 import hair_short from './hair/short.json';
 import hair_long from './hair/long.json';
 import hair_monk from './hair/monk.json';
+import hair_short_curls from './hair/short_curls.json';
 import facial_hair_none from './facial_hair/none.json';
 import facial_hair_full_beard from './facial_hair/full_beard.json';
 import facial_hair_mustache from './facial_hair/mustache.json';
@@ -44,6 +45,7 @@ const PATTERNS: Record<string, Pattern> = {
     'hair/short': hair_short as any,
     'hair/long': hair_long as any,
     'hair/monk': hair_monk as any,
+    'hair/short_curls': hair_short_curls as any,
     'facial_hair/none': facial_hair_none as any,
     'facial_hair/full_beard': facial_hair_full_beard as any,
     'facial_hair/mustache': facial_hair_mustache as any,

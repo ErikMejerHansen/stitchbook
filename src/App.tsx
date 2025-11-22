@@ -61,6 +61,7 @@ export function App() {
         { label: 'Short', value: 'short' },
         { label: 'Long', value: 'long' },
         { label: 'Monk', value: 'monk', enabled: true },
+        { label: 'Short Curls', value: 'short_curls', enabled: true },
       ],
     },
     {
