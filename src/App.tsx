@@ -98,6 +98,8 @@ export function App() {
         { label: 'Staff', value: 'staff' },
         { label: 'Axe', value: 'axe' },
         { label: 'Bow', value: 'bow' },
+        { label: 'Warhammer', value: 'warhammer' },
+        { label: 'Buckler', value: 'buckler' },
       ],
     },
     {
@@ -109,6 +111,8 @@ export function App() {
         { label: 'Staff', value: 'staff' },
         { label: 'Axe', value: 'axe' },
         { label: 'Bow', value: 'bow' },
+        { label: 'Warhammer', value: 'warhammer' },
+        { label: 'Buckler', value: 'buckler' },
       ],
     },
     {
