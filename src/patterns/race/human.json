@@ -51,7 +51,7 @@
             "step": "R15: 4sc, *dec*x6, 4sc, *dec*x6"
         },
         {
-            "step": "R16: 1sc, *dec*x6, 1sc"
+            "step": "R16: 4sc, *dec*x6, 4sc"
         },
         {
             "step": "Add eyes, fill"
