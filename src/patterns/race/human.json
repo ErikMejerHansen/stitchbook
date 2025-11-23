@@ -21,7 +21,7 @@
             "step": "R5: *3sc, inc*"
         },
         {
-            "step": "R6: 14sc, inc, inc, 14"
+            "step": "R6: 14sc, inc, inc, 14sc"
         },
         {
             "step": "R7: sc around"
