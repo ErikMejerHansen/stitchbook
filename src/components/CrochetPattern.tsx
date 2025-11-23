@@ -21,9 +21,23 @@ type Props = {
 export default function CrochetPattern({ categories, selectedOptions, characterName, onBack }: Props) {
     const [keepAwake, setKeepAwake] = useState(false);
     const [wakeLock, setWakeLock] = useState<WakeLockSentinel | null>(null);
+    const [completedSteps, setCompletedSteps] = useState<Set<string>>(new Set());
 
     // Get the selected race for race-specific patterns
     const selectedRace = selectedOptions['Race'];
+
+    // Toggle step completion
+    const toggleStepCompletion = (stepId: string) => {
+        setCompletedSteps(prev => {
+            const newSet = new Set(prev);
+            if (newSet.has(stepId)) {
+                newSet.delete(stepId);
+            } else {
+                newSet.add(stepId);
+            }
+            return newSet;
+        });
+    };
 
     // Build an array of pattern sections based on selected options
     const sections: Array<{ category: string; value: string; pattern: Pattern | null }> = categories.map(cat => {
@@ -394,10 +408,29 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
                                             }
 
                                             const imageUrl = st.image ? STEP_IMAGES[st.image] : null;
+                                            const stepId = `${s.category}-${i}`;
+                                            const isCompleted = completedSteps.has(stepId);
 
                                             return (
-                                                <li key={i} className="pattern-step" style={{ display: 'flex', alignItems: 'flex-start', gap: '16px' }}>
-                                                    <span style={{ flex: 1 }}>{st.step}</span>
+                                                <li
+                                                    key={i}
+                                                    className="pattern-step"
+                                                    style={{
+                                                        display: 'flex',
+                                                        alignItems: 'flex-start',
+                                                        gap: '16px',
+                                                        cursor: 'pointer',
+                                                        userSelect: 'none'
+                                                    }}
+                                                    onClick={() => toggleStepCompletion(stepId)}
+                                                >
+                                                    <span style={{
+                                                        flex: 1,
+                                                        textDecoration: isCompleted ? 'line-through' : 'none',
+                                                        opacity: isCompleted ? 0.6 : 1
+                                                    }}>
+                                                        {st.step}
+                                                    </span>
                                                     {imageUrl && (
                                                         <div className="step-image">
                                                             <img
