@@ -1,0 +1,112 @@
+{
+    "title": "Elf",
+    "description": "Elf head and torso with pointed ears",
+    "stitches": [
+        {
+            "step": "=== Head ==="
+        },
+        {
+            "step": "R1: MR6"
+        },
+        {
+            "step": "R2: *inc*"
+        },
+        {
+            "step": "R3: *1sc, inc*"
+        },
+        {
+            "step": "R4: *2sc, inc*"
+        },
+        {
+            "step": "R5: *3sc, inc*"
+        },
+        {
+            "step": "R6: 14sc, inc, inc, 14sc"
+        },
+        {
+            "step": "R7: sc around"
+        },
+        {
+            "step": "R8: sc around"
+        },
+        {
+            "step": "R9: sc around, mark stitch 15 and 19"
+        },
+        {
+            "step": "R10: 10sc, inc, 1sc, inc, 1sc, inc, 2sc, inc, 1sc, inc, 1sc, inc, 10sc"
+        },
+        {
+            "step": "R11: sc around"
+        },
+        {
+            "step": "R12: sc around"
+        },
+        {
+            "step": "R13: sc around"
+        },
+        {
+            "step": "R14: 10sc, dec, 1sc, dec, 1sc, dec, 4sc, dec, 1sc, dec, 1sc, dec, 8sc"
+        },
+        {
+            "step": "R15: 2sc, *dec*x6, 4sc, *dec*x6, 2sc"
+        },
+        {
+            "step": "R16: 4sc, *dec*x6, 4sc"
+        },
+        {
+            "step": "Add eyes, fill"
+        },
+        {
+            "step": "Optional: Embroider eyelashes"
+        },
+        {
+            "step": "Optional: Embroider scar"
+        },
+        {
+            "step": "=== Torso ==="
+        },
+        {
+            "step": "R17: Change to torso color, FLO: *6sc, inc*"
+        },
+        {
+            "step": "R18: *7sc, inc*"
+        },
+        {
+            "step": "R19: *5sc, inc*"
+        },
+        {
+            "step": "R20: sc around, fill along the way"
+        },
+        {
+            "step": "R21: sc around"
+        },
+        {
+            "step": "R22: sc around"
+        },
+        {
+            "step": "R23: sc around"
+        },
+        {
+            "step": "R24: sc around"
+        },
+        {
+            "step": "R25: BLO: sc around"
+        },
+        {
+            "step": "R26: *1sc, dec*"
+        },
+        {
+            "step": "R27: *dec* around"
+        },
+        {
+            "step": "R28: Close off"
+        },
+        {
+            "step": "=== Ears ==="
+        },
+        {
+            "step": "Make two. MR3, ch4, turn, skip 2, sc2, form and sew on side of head"
+        }
+    ],
+    "notes": "MR6 = Magic Ring with 6 stitches\nsc = single crochet\ninc = increase (2sc in same stitch)\ndec = decrease (invisible decrease)\nFLO = front loops only\nBLO = back loops only\nch = chain"
+}

@@ -1,5 +1,6 @@
 import race_human from './race/human.json';
 import race_dwarf from './race/dwarf.json';
+import race_elf from './race/elf.json';
 import torso_cloak from './torso/human/cloak.json';
 import torso_chain_mail from './torso/human/chain.json';
 import torso_dwarf_plate from './torso/dwarf/plate.json';
@@ -30,6 +31,7 @@ export type Pattern = {
 const PATTERNS: Record<string, Pattern> = {
     'race/human': race_human as any,
     'race/dwarf': race_dwarf as any,
+    'race/elf': race_elf as any,
     'torso/human/cloak': torso_cloak as any,
     'torso/human/mail': torso_chain_mail as any,
     'torso/dwarf/plate': torso_dwarf_plate as any,

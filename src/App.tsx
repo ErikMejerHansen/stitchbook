@@ -49,7 +49,7 @@ export function App() {
       name: 'Race',
       options: [
         { label: 'Human', value: 'human', enabled: true },
-        { label: 'Elf', value: 'elf' },
+        { label: 'Elf', value: 'elf', enabled: true },
         { label: 'Halfling', value: 'halfling' },
         { label: 'Dwarf', value: 'dwarf', enabled: true },
       ],
