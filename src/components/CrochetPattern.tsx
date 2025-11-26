@@ -211,8 +211,7 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
                         const spaceNeeded = hasImage ? 50 : 5;
                         checkAddPage(spaceNeeded);
 
-                        const stepText = `${index + 1}. ${stitch.step}`;
-                        const split = pdf.splitTextToSize(stepText, contentWidth - 5);
+                        const split = pdf.splitTextToSize(stitch.step, contentWidth - 5);
                         pdf.text(split, margin + 5, yPosition);
                         yPosition += split.length * 4 + 2;
 
