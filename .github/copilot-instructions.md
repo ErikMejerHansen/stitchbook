@@ -40,8 +40,9 @@ Three views managed in `App.tsx`:
 ```
 
 **Image handling**: Optional `image` field in stitch steps
-- Images imported statically in `CrochetPattern.tsx` via `STEP_IMAGES` record
+- Images imported statically in `utils/patternImages.ts` via `STEP_IMAGES` record
 - Uses `new URL('../assets/...', import.meta.url)` for Parcel bundling
+- Shared between UI rendering and PDF generation
 - Missing images show "(Image not found)" message
 
 ## Development Conventions
@@ -83,13 +84,15 @@ npm run build  # Production build to dist/
 
 **Adding Pattern Images**:
 1. Place image in `src/assets/`
-2. Add to `STEP_IMAGES` in `CrochetPattern.tsx`
+2. Add to `STEP_IMAGES` in `src/utils/patternImages.ts`
 3. Reference in pattern JSON: `"image": "filename.jpg"`
 
 ## Key Files
 - `App.tsx`: Main orchestrator, routing, state, category definitions
 - `CardBuilder.tsx`: Multi-step wizard for character customization
-- `CrochetPattern.tsx`: Pattern rendering, image display
+- `CrochetPattern.tsx`: Pattern rendering, image display, progress tracking
+- `utils/pdfGenerator.ts`: PDF generation logic (extracted from CrochetPattern)
+- `utils/patternImages.ts`: Shared image imports for UI and PDF
 - `patterns/index.ts`: Pattern registry and lookup
 - `types.ts`: Core types (`Category`, `CharacterOption`)
 - `patterns/README.md`: Pattern authoring guide
