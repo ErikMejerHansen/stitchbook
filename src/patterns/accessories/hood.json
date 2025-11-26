@@ -1,0 +1,73 @@
+{
+    "title": "Hood",
+    "description": "Crocheted hood with trim",
+    "stitches": [
+        {
+            "step": "R1: 16sc, turn, ch1"
+        },
+        {
+            "step": "R2: 16sc, {3sc} in ch2 space to \"round the corner\", 16sc on the other side, turn, ch1"
+        },
+        {
+            "step": "R3: 16sc, inc, inc, inc, 16sc, turn, ch1"
+        },
+        {
+            "step": "R4: 16sc, *1sc, inc*x3, 16sc, turn, ch1"
+        },
+        {
+            "step": "R5: 16sc, *2sc, inc*x3, 16sc, turn, ch1"
+        },
+        {
+            "step": "R6: 16sc, *3sc, inc*x3, 16sc, turn, ch1"
+        },
+        {
+            "step": "R7: 16sc, *4sc, inc*x3, 16sc, turn, ch1"
+        },
+        {
+            "step": "R8: 16sc, *5sc, inc*x3, 16sc, turn, ch1"
+        },
+        {
+            "step": "R9: 16sc, *6sc, inc*x3, 16sc, turn, ch1"
+        },
+        {
+            "step": "R10: sc across, turn, ch1"
+        },
+        {
+            "step": "R11: sc across, turn, ch2"
+        },
+        {
+            "step": "R12: sc across, turn, ch3"
+        },
+        {
+            "step": "R13: sc across, turn, ch4"
+        },
+        {
+            "step": "R14: sc across, turn, ch5"
+        },
+        {
+            "step": "R15: sc across, turn, ch6"
+        },
+        {
+            "step": "R16: sc across, turn, ch7"
+        },
+        {
+            "step": "R17: sc across, turn, ch8"
+        },
+        {
+            "step": "R18: sc across, turn, ch8"
+        },
+        {
+            "step": "=== Trim ==="
+        },
+        {
+            "step": "Change to trim color"
+        },
+        {
+            "step": "14sc, hdc, dc, dc, hdc, 14sc"
+        },
+        {
+            "step": "Finish off, leave long tail"
+        }
+    ],
+    "notes": "sc = single crochet\ninc = increase (2sc in same stitch)\nhdc = half double crochet\ndc = double crochet\nch = chain"
+}

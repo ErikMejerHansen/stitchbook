@@ -122,6 +122,7 @@ export function App() {
         { label: 'Necklace', value: 'necklace' },
         { label: 'Cape', value: 'cape' },
         { label: 'Backpack', value: 'backpack' },
+        { label: 'Hood', value: 'hood', enabled: true },
         { label: 'None', value: 'none', enabled: true },
       ],
     },

@@ -12,6 +12,7 @@ import left_arm_shield from './left_arm/shield.json';
 import right_arm_sword from './right_arm/sword.json';
 import right_arm_shield from './right_arm/shield.json';
 import accessories_none from './accessories/none.json';
+import accessories_hood from './accessories/hood.json';
 import hair_bald from './hair/bald.json';
 import hair_short from './hair/short.json';
 import hair_long from './hair/long.json';
@@ -43,6 +44,7 @@ const PATTERNS: Record<string, Pattern> = {
     'right_arm/sword': right_arm_sword as any,
     'right_arm/shield': right_arm_shield as any,
     'accessories/none': accessories_none as any,
+    'accessories/hood': accessories_hood as any,
     'hair/bald': hair_bald as any,
     'hair/short': hair_short as any,
     'hair/long': hair_long as any,
