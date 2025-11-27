@@ -1,0 +1,37 @@
+{
+    "title": "Dwarf Boots",
+    "description": "Short sturdy boots for dwarves",
+    "stitches": [
+        {
+            "step": "Make 2"
+        },
+        {
+            "step": "R1: Start in brown, Ch4"
+        },
+        {
+            "step": "R2: Turn, sc2, inc"
+        },
+        {
+            "step": "R3: Other side, sc2, inc, place round marker in last stitch"
+        },
+        {
+            "step": "R4: FLO sc around"
+        },
+        {
+            "step": "R5: Sc around"
+        },
+        {
+            "step": "R6: 3sc, dec, 3sc"
+        },
+        {
+            "step": "R7: Change to torso color, sc around, leave tail for sewing"
+        },
+        {
+            "step": "Optional: fur trim. Attach light brown between brown and torso, sc around, fasten"
+        },
+        {
+            "step": "Sew to bottom of torso"
+        }
+    ],
+    "notes": "Make 2 boots total. FLO = Front Loop Only, BLO = Back Loop Only"
+}

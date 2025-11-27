@@ -1,0 +1,52 @@
+{
+    "title": "Elf Boots",
+    "description": "Tall elf boots with optional fur trim",
+    "stitches": [
+        {
+            "step": "Make 2"
+        },
+        {
+            "step": "R1: Start in brown, Ch4"
+        },
+        {
+            "step": "R2: Turn, sc2, inc"
+        },
+        {
+            "step": "R3: Other side, sc2, inc, place round marker in last stitch"
+        },
+        {
+            "step": "R4: FLO sc around"
+        },
+        {
+            "step": "R5: Sc around"
+        },
+        {
+            "step": "R6: 3sc, dec, 3sc"
+        },
+        {
+            "step": "R7: BLO sc around"
+        },
+        {
+            "step": "R8: BLO sc around"
+        },
+        {
+            "step": "R9: Change to torso color, sc around"
+        },
+        {
+            "step": "R10: Sc around"
+        },
+        {
+            "step": "R11: Sc around"
+        },
+        {
+            "step": "R12: Sc around"
+        },
+        {
+            "step": "R13: Optional: fur trim. Attach light brown between brown and torso, sc around, fasten"
+        },
+        {
+            "step": "Sew to bottom of torso"
+        }
+    ],
+    "notes": "Make 2 boots total. FLO = Front Loop Only, BLO = Back Loop Only"
+}

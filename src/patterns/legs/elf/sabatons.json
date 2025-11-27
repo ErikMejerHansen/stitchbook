@@ -1,0 +1,49 @@
+{
+    "title": "Elf Sabatons",
+    "description": "Metal boot armor for elves",
+    "stitches": [
+        {
+            "step": "Make 2"
+        },
+        {
+            "step": "R1: Start in steel, Ch4"
+        },
+        {
+            "step": "R2: Turn, sc2, inc"
+        },
+        {
+            "step": "R3: Other side, sc2, inc, place round marker in last stitch"
+        },
+        {
+            "step": "R4: FLO sc around"
+        },
+        {
+            "step": "R5: Sc around"
+        },
+        {
+            "step": "R6: 3sc, dec, 3sc"
+        },
+        {
+            "step": "R7: BLO sc around"
+        },
+        {
+            "step": "R8: BLO sc around"
+        },
+        {
+            "step": "R9: Sc around"
+        },
+        {
+            "step": "R10: Sc around"
+        },
+        {
+            "step": "R11: Sc around"
+        },
+        {
+            "step": "R12: Sc around, leave tail for sewing"
+        },
+        {
+            "step": "Sew to bottom of torso"
+        }
+    ],
+    "notes": "Make 2 sabatons total. FLO = Front Loop Only, BLO = Back Loop Only"
+}
