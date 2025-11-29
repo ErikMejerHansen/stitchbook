@@ -478,6 +478,18 @@ button.enabled {
   margin-top: 0;
 }
 
+.general-notes a {
+  color: #8b5a3c;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 2px;
+}
+
+.general-notes a:hover {
+  color: #6b4423;
+  text-decoration-style: solid;
+}
+
 .general-notes p:last-of-type {
   margin-bottom: 0;
 }

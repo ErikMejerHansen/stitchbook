@@ -268,6 +268,18 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
                     Download PDF
                 </button>
             </div>
+
+            <div className="general-notes" style={{ marginTop: '2rem', fontSize: '0.9em' }}>
+                <h3 className="pattern-heading">License</h3>
+                <p>
+                    These patterns are licensed under <strong><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY)</a></strong>.
+                    You are free to share and adapt the patterns, but you must give appropriate credit.
+                </p>
+                <p>
+                    <strong>Important:</strong> Anything you crochet using these patterns is yours and yours alone! 
+                    You can sell, gift, or do whatever you want with your finished creations - no attribution required for physical items.
+                </p>
+            </div>
         </div>
     );
 }
