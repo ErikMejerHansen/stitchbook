@@ -276,7 +276,7 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
                     You are free to share and adapt the patterns, but you must give appropriate credit.
                 </p>
                 <p>
-                    <strong>Important:</strong> Anything you crochet using these patterns is yours and yours alone! 
+                    <strong>Important:</strong> Anything you crochet using these patterns is yours and yours alone!
                     You can sell, gift, or do whatever you want with your finished creations - no attribution required for physical items.
                 </p>
             </div>
