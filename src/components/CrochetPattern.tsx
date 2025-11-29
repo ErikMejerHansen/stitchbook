@@ -40,6 +40,11 @@ export default function CrochetPattern({ categories, selectedOptions, characterN
         return { category: cat.name, value: sel, pattern: p };
     });
 
+    // Scroll to top when component mounts
+    useEffect(() => {
+        window.scrollTo(0, 0);
+    }, []);
+
     // Handle wake lock
     useEffect(() => {
         const requestWakeLock = async () => {
