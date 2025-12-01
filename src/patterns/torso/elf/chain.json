@@ -1,0 +1,96 @@
+{
+    "title": "Chain Mail",
+    "description": "Elven chain mail torso with pauldrons and arms",
+    "stitches": [
+        {
+            "step": "=== Torso ==="
+        },
+        {
+            "step": "R1: ch22, form ring, sc1, set round marker"
+        },
+        {
+            "step": "R2: *ch2, skip 2, slst*"
+        },
+        {
+            "step": "R3: *ch2, skip 2, BLO slst*"
+        },
+        {
+            "step": "R4: *ch2, skip 2, BLO slst*"
+        },
+        {
+            "step": "R5: *ch2, skip 2, BLO slst*"
+        },
+        {
+            "step": "R6: *ch2, skip 2, BLO slst*"
+        },
+        {
+            "step": "R7: *ch2, skip 2, BLO slst*"
+        },
+        {
+            "step": "R8: *ch2, skip 2, BLO slst*"
+        },
+        {
+            "step": "R9: *ch2, skip 2, BLO slst*"
+        },
+        {
+            "step": "R10: Finish off"
+        },
+        {
+            "step": "=== Pauldrons (make 2) ==="
+        },
+        {
+            "step": "R11: Reattach at 4. Precise location isn't too important, just make sure the pauldrons are on opposite sides"
+        },
+        {
+            "step": "R12: *inc*x3, ch1, turn"
+        },
+        {
+            "step": "R13: Sc6, ch1, turn"
+        },
+        {
+            "step": "R14: Sc6, leave tail"
+        },
+        {
+            "step": "R15: Reattach at 10"
+        },
+        {
+            "step": "R16: *inc*x3, ch1, turn"
+        },
+        {
+            "step": "R17: Sc6, ch1, turn"
+        },
+        {
+            "step": "R18: Sc6, leave tail"
+        },
+        {
+            "step": "R19: Sew arms in place under pauldrons"
+        },
+        {
+            "step": "R20: Sew pauldrons to arms to form them"
+        },
+        {
+            "step": "=== Arms (make 2) ==="
+        },
+        {
+            "step": "R22: MR6"
+        },
+        {
+            "step": "R23: Sc around"
+        },
+        {
+            "step": "R24: Sc around"
+        },
+        {
+            "step": "R25: Sc around"
+        },
+        {
+            "step": "R26: Sc around"
+        },
+        {
+            "step": "R27: Sc around, insert magnet. Use a needle to push the magnet to the starting end of the arm. (I use small 3x1 mm disk magnets. Go bigger if you are using a larger hook or tend to do loose crochets)"
+        },
+        {
+            "step": "R28: Close off"
+        }
+    ]
+}

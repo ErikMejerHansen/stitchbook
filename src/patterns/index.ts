@@ -4,6 +4,7 @@ import race_elf from './race/elf.json';
 import torso_cloak from './torso/human/cloak.json';
 import torso_chain_mail from './torso/human/chain.json';
 import torso_dwarf_plate from './torso/dwarf/plate.json';
+import torso_elf_chain from './torso/elf/chain.json';
 import legs_low_boots from './legs/human/boots.json';
 import legs_human_sabatons from './legs/human/sabatons.json';
 import legs_dwarf_boots from './legs/dwarf/boots.json';
@@ -39,6 +40,7 @@ const PATTERNS: Record<string, Pattern> = {
     'torso/human/cloak': torso_cloak as any,
     'torso/human/mail': torso_chain_mail as any,
     'torso/dwarf/plate': torso_dwarf_plate as any,
+    'torso/elf/mail': torso_elf_chain as any,
     'legs/human/boots': legs_low_boots as any,
     'legs/human/sabatons': legs_human_sabatons as any,
     'legs/dwarf/boots': legs_dwarf_boots as any,
