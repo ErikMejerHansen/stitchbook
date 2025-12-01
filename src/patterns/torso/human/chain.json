@@ -3,81 +3,88 @@
     "description": "Chain mail torso with pauldrons and arms",
     "stitches": [
         {
-            "step": "Torso R1: ch22, form ring, sc1"
+            "step": "=== Torso ==="
         },
         {
-            "step": "R2: *{ch2, skip 2, slst}*"
+            "step": "R1: ch22, form ring, sc1"
         },
         {
-            "step": "R3: *{ch2, skip 2, BLO slst}*"
+            "step": "R2: *ch2, skip 2, slst*"
         },
         {
-            "step": "R4: *{ch2, skip 2, BLO slst}*"
+            "step": "R3: *ch2, skip 2, BLO slst*"
         },
         {
-            "step": "R5: *{ch2, skip 2, BLO slst}*"
+            "step": "R4: *ch2, skip 2, BLO slst*"
         },
         {
-            "step": "R6: *{ch2, skip 2, BLO slst}*"
+            "step": "R5: *ch2, skip 2, BLO slst*"
         },
         {
-            "step": "R7: *{ch2, skip 2, BLO slst}*",
-            "image": "human_torso_mail.jpg"
+            "step": "R6: *ch2, skip 2, BLO slst*"
         },
         {
-            "step": "Pauldrons"
+            "step": "R7: *ch2, skip 2, BLO slst*"
         },
         {
-            "step": "R1: Reattach at R4"
+            "step": "Finish off"
         },
         {
-            "step": "R2: *inc*x3, ch1, turn"
+            "step": "=== Pauldrons (make 2) ==="
         },
         {
-            "step": "R3: Sc6, ch1, turn"
+            "step": "R8: Reattach at 4. Precise location isn't too important, just make sure the pauldrons are on opposite sides"
         },
         {
-            "step": "R4: Sc6, leave tail"
+            "step": "R9: *inc*x3, ch1, turn"
         },
         {
-            "step": "R5: Reattach at R10"
+            "step": "R10: Sc6, ch1, turn"
         },
         {
-            "step": "R6: *inc*x3, ch1, turn"
+            "step": "R11: Sc6, leave tail"
         },
         {
-            "step": "R7: Sc6, ch1, turn"
+            "step": "R12: Reattach at 10"
         },
         {
-            "step": "R8: Sc6, leave tail"
+            "step": "R13: *inc*x3, ch1, turn"
         },
         {
-            "step": "Assembly: Sew arms in place under pauldrons, sew pauldrons to arms to form them"
+            "step": "R14: Sc6, ch1, turn"
         },
         {
-            "step": "Arms (make 2)"
+            "step": "R15: Sc6, leave tail"
         },
         {
-            "step": "R1: Magic ring: 6sc"
+            "step": "R16: Sew arms in place under pauldrons"
         },
         {
-            "step": "R2: sc around"
+            "step": "R17: Sew pauldrons to arms to form them"
         },
         {
-            "step": "R3: sc around"
+            "step": "=== Arms (make 2) ==="
         },
         {
-            "step": "R4: sc around"
+            "step": "R19: MR6"
         },
         {
-            "step": "R5: sc around"
+            "step": "R20: Sc around"
         },
         {
-            "step": "R6: sc around, insert magnet (I use small 3x1 mm disk magnets. Go bigger if you are using a larger hook or tend to do loose crochets)"
+            "step": "R21: Sc around"
         },
         {
-            "step": "R7: close off"
+            "step": "R22: Sc around"
+        },
+        {
+            "step": "R23: Sc around"
+        },
+        {
+            "step": "R24: Sc around, insert magnet. Use a needle to push the magnet to the starting end of the arm. (I use small 3x1 mm disk magnets. Go bigger if you are using a larger hook or tend to do loose crochets)"
+        },
+        {
+            "step": "R25: Close off"
         }
-    ],
-    "notes": "BLO = Back Loop Only. The chain mail texture is created by working in the back loops only."
+    ]
 }
