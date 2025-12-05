@@ -66,7 +66,7 @@
             "step": "R3: ch1, sc3, hdc, dc, dc, hdc, sc3"
         },
         {
-            "step": "Attach trim color, sc across bottom"
+            "step": "Change to trim color, sc across bottom"
         },
         {
             "step": "=== Front Overlay Piece ==="
@@ -81,7 +81,7 @@
             "step": "R3: ch1, sc2, hdc, dc, tr, tr, dc, hdc, sc2"
         },
         {
-            "step": "Attach trim color, sc across bottom"
+            "step": "Change to trim color, sc across bottom"
         },
         {
             "step": "=== Assembly ==="
