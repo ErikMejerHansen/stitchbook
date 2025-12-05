@@ -1,0 +1,151 @@
+{
+    "title": "Plate Armor",
+    "description": "Plate armor torso with front overlay, gorget, and pauldrons",
+    "stitches": [
+        {
+            "step": "The plate armor is made up of several separate pieces, you may want to label them until you're ready for assembly. I leave long tails to attach labels to and only finish off the pieces just before assembly."
+        },
+        {
+            "step": "=== Back Piece ==="
+        },
+        {
+            "step": "R1: ch12, turn"
+        },
+        {
+            "step": "R2: ch1, sc12, turn"
+        },
+        {
+            "step": "R3: ch1, sc12, turn"
+        },
+        {
+            "step": "R4: ch1, sc12, turn"
+        },
+        {
+            "step": "R5: ch1, sc12, turn"
+        },
+        {
+            "step": "R6: ch1, sc12, turn"
+        },
+        {
+            "step": "R7: ch1, sc12, finish off"
+        },
+        {
+            "step": "=== Front Piece ==="
+        },
+        {
+            "step": "R1: ch10, turn"
+        },
+        {
+            "step": "R2: ch1, sc10, turn"
+        },
+        {
+            "step": "R3: ch1, sc10, turn"
+        },
+        {
+            "step": "R4: ch1, sc10, turn"
+        },
+        {
+            "step": "R5: ch1, sc10, turn"
+        },
+        {
+            "step": "R6: ch1, sc10, turn"
+        },
+        {
+            "step": "R7: ch1, sc10, finish off"
+        },
+        {
+            "step": "=== Gorget ==="
+        },
+        {
+            "step": "R1: ch10, turn"
+        },
+        {
+            "step": "R2: ch1, sc10, turn"
+        },
+        {
+            "step": "R3: ch1, sc3, hdc, dc, dc, hdc, sc3"
+        },
+        {
+            "step": "Attach trim color, sc across bottom"
+        },
+        {
+            "step": "=== Front Overlay Piece ==="
+        },
+        {
+            "step": "R1: ch10, turn"
+        },
+        {
+            "step": "R2: ch1, sc4, dc, dc, sc4, turn"
+        },
+        {
+            "step": "R3: ch1, sc2, hdc, dc, tr, tr, dc, hdc, sc2"
+        },
+        {
+            "step": "Attach trim color, sc across bottom"
+        },
+        {
+            "step": "=== Assembly ==="
+        },
+        {
+            "step": "Sew the front overlay piece to the front piece. Sew the top of the front overlay piece to the top of the front piece"
+        },
+        {
+            "step": "Sew the gorget to the front overlay piece. Sew the bottom of the gorget to the top of the front overlay piece"
+        },
+        {
+            "step": "Sew the back and front pieces together"
+        },
+        {
+            "step": "=== Arms (make 2) ==="
+        },
+        {
+            "step": "R1: MR6"
+        },
+        {
+            "step": "R2: Sc around"
+        },
+        {
+            "step": "R3: Sc around"
+        },
+        {
+            "step": "R4: Sc around"
+        },
+        {
+            "step": "R5: Sc around"
+        },
+        {
+            "step": "R6: Sc around, insert magnet. Use a needle to push the magnet to the starting end of the arm. (I use small 3x1 mm disk magnets. Go bigger if you are using a larger hook or tend to do loose crochets)"
+        },
+        {
+            "step": "R7: Close off"
+        },
+        {
+            "step": "=== Pauldrons (make 2) ==="
+        },
+        {
+            "step": "Attach just behind gorget, one on each side"
+        },
+        {
+            "step": "R1: *inc*x3, turn"
+        },
+        {
+            "step": "R2: ch1, sc6, turn"
+        },
+        {
+            "step": "R3: ch1, sc6, turn"
+        },
+        {
+            "step": "R4: ch1, sc6, turn"
+        },
+        {
+            "step": "Change to trim color, ch1, sc6, finish off"
+        },
+        {
+            "step": "Sew arms in place under pauldrons"
+        },
+        {
+            "step": "Optionally sew pauldrons to arms to form them"
+        }
+    ],
+    "notes": "MR6 = Magic Ring with 6 stitches, ch = Chain, sc = Single Crochet, hdc = Half Double Crochet, dc = Double Crochet, tr = Treble Crochet, inc = Increase"
+}
