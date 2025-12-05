@@ -75,6 +75,9 @@
             "step": "R3: Ch1, sc4, hdc, dc, tr, tr, dc, hdc, sc4"
         },
         {
+            "step": "Attach trim color, sc across bottom"
+        },
+        {
             "step": "=== Assembly ==="
         },
         {
