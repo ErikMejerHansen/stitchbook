@@ -2,6 +2,9 @@
 dist/
 node_modules/
 
+# macOS
+.DS_Store
+
 # Keep raw assets in git, ignore processed ones (they're generated)
 # If you want to version processed assets too, comment out the next line
 # src/assets/*.webp
