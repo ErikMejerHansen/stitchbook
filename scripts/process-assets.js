@@ -52,18 +52,18 @@ async function processImage(inputPath, outputPath, settings) {
 
 async function getAllImageFiles(dir, fileList = []) {
     const files = fs.readdirSync(dir);
-    
+
     for (const file of files) {
         const filePath = path.join(dir, file);
         const stat = fs.statSync(filePath);
-        
+
         if (stat.isDirectory()) {
             getAllImageFiles(filePath, fileList);
         } else if (/\.(jpg|jpeg|png|webp)$/i.test(file)) {
             fileList.push(filePath);
         }
     }
-    
+
     return fileList;
 }
 
