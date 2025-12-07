@@ -5,7 +5,8 @@
   "source": "src/index.html",
   "scripts": {
     "start": "parcel",
-    "build": "parcel build --public-url /"
+    "build": "parcel build --public-url /",
+    "process-assets": "node scripts/process-assets.js"
   },
   "dependencies": {
     "html2canvas": "^1.4.1",

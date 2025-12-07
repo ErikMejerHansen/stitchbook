@@ -4,20 +4,26 @@ import CharacterGraphic from './CharacterGraphic';
 
 // Map of selection combinations to preview images
 const PREVIEW_IMAGES: Record<string, string> = {
-    'human_bald_full_beard_mail_boots_sword_shield_none': new URL('../assets/first_preview.png', import.meta.url).toString(),
-    'human_bald_full_beard_mail_boots_shield_sword_none': new URL('../assets/second_preview.png', import.meta.url).toString(),
-    // Add more combinations as you create them
+    'human_bald_fullbeard_mail_boots_sword_shield_none': new URL('../assets/first_preview.png', import.meta.url).toString(),
+    'human_bald_fullbeard_mail_boots_shield_sword_none': new URL('../assets/second_preview.png', import.meta.url).toString(),
+    'dwarf_shortcurls_none_plate_sabatons_empty_empty_hood': new URL('../assets/dwarf_shortcurls_none_plate_sabatons_empty_empty_hood_preview.webp', import.meta.url).toString(),
+    'dwarf_shortcurls_none_plate_sabatons_empty_empty_none': new URL('../assets/dwarf_shortcurls_none_plate_sabatons_empty_empty_none_preview.webp', import.meta.url).toString(),
+    'dwarf_shortcurls_none_plate_sabatons_shield_sword_none': new URL('../assets/dwarf_shortcurls_none_plate_sabatons_shield_sword_none_preview.webp', import.meta.url).toString(),
+    'dwarf_shortcurls_none_plate_sabatons_sword_shield_none': new URL('../assets/dwarf_shortcurls_none_plate_sabatons_sword_shield_none_preview.webp', import.meta.url).toString(),
 };
 
 // Helper function to generate a key from selections
 function getPreviewKey(selections: Record<string, string>): string {
     // Create a consistent key from selections in a specific order
     const keys = ['Race', 'Hair', 'Facial Hair', 'Torso', 'Legs', 'Left Arm', 'Right Arm', 'Accessories'];
-    return keys
+    const key = keys
         .map(key => selections[key] || 'none')
         .join('_')
         .toLowerCase()
         .replace(/\s+/g, '_');
+
+    console.log('Preview key:', key); // Debug log
+    return key;
 }
 
 type Props = {

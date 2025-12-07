@@ -61,14 +61,14 @@ export function App() {
         { label: 'Short', value: 'short' },
         { label: 'Long', value: 'long' },
         { label: 'Monk', value: 'monk', enabled: true },
-        { label: 'Short Curls', value: 'short_curls', enabled: true },
+        { label: 'Short Curls', value: 'shortcurls', enabled: true },
       ],
     },
     {
       name: 'Facial Hair',
       options: [
         { label: 'None', value: 'none', enabled: true },
-        { label: 'Full Beard', value: 'full_beard', enabled: true },
+        { label: 'Full Beard', value: 'fullbeard', enabled: true },
         { label: 'Mustache', value: 'mustache' },
       ],
     },

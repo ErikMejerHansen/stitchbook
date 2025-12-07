@@ -60,8 +60,10 @@ const PATTERNS: Record<string, Pattern> = {
     'hair/long': hair_long as any,
     'hair/monk': hair_monk as any,
     'hair/short_curls': hair_short_curls as any,
+    'hair/shortcurls': hair_short_curls as any,  // Alias for shortcurls without underscore
     'facial_hair/none': facial_hair_none as any,
     'facial_hair/full_beard': facial_hair_full_beard as any,
+    'facial_hair/fullbeard': facial_hair_full_beard as any,  // Alias for fullbeard without underscore
     'facial_hair/mustache': facial_hair_mustache as any,
 };
 
