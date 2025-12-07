@@ -38,6 +38,7 @@ type Props = {
 export default function CardBuilder({ categories, characterName, onCharacterNameChange, onComplete, initialSelections = {}, initialStep = 0 }: Props) {
     const [currentStep, setCurrentStep] = useState(initialStep);
     const [selections, setSelections] = useState<Record<string, string>>(initialSelections);
+    const [lightboxOpen, setLightboxOpen] = useState(false);
 
     const isPreviewStep = currentStep === categories.length;
     const currentCategory = !isPreviewStep ? categories[currentStep] : null;
@@ -102,19 +103,54 @@ export default function CardBuilder({ categories, characterName, onCharacterName
                             const previewImageUrl = PREVIEW_IMAGES[previewKey];
 
                             return previewImageUrl ? (
-                                <div style={{
-                                    display: 'inline-block',
-                                    padding: '1rem',
-                                    background: 'rgba(255, 255, 255, 0.6)',
-                                    borderRadius: '12px',
-                                    boxShadow: '0 2px 8px rgba(0, 0, 0, 0.08)'
-                                }}>
-                                    <img
-                                        src={previewImageUrl}
-                                        alt="Your finished character preview"
-                                        style={{ maxWidth: '300px', width: '100%', height: 'auto', borderRadius: '8px', display: 'block' }}
-                                    />
-                                </div>
+                                <>
+                                    <div
+                                        style={{
+                                            display: 'inline-block',
+                                            padding: '1rem',
+                                            background: 'rgba(255, 255, 255, 0.6)',
+                                            borderRadius: '12px',
+                                            boxShadow: '0 2px 8px rgba(0, 0, 0, 0.08)',
+                                            cursor: 'pointer'
+                                        }}
+                                        onClick={() => setLightboxOpen(true)}
+                                        title="Click to enlarge"
+                                    >
+                                        <img
+                                            src={previewImageUrl}
+                                            alt="Your finished character preview"
+                                            style={{ maxWidth: '300px', width: '100%', height: 'auto', borderRadius: '8px', display: 'block' }}
+                                        />
+                                    </div>
+                                    {lightboxOpen && (
+                                        <div
+                                            style={{
+                                                position: 'fixed',
+                                                top: 0,
+                                                left: 0,
+                                                right: 0,
+                                                bottom: 0,
+                                                backgroundColor: 'rgba(0, 0, 0, 0.9)',
+                                                display: 'flex',
+                                                alignItems: 'center',
+                                                justifyContent: 'center',
+                                                zIndex: 9999,
+                                                cursor: 'pointer'
+                                            }}
+                                            onClick={() => setLightboxOpen(false)}
+                                        >
+                                            <img
+                                                src={previewImageUrl}
+                                                alt="Your finished character preview (enlarged)"
+                                                style={{
+                                                    maxWidth: '90vw',
+                                                    maxHeight: '90vh',
+                                                    objectFit: 'contain'
+                                                }}
+                                            />
+                                        </div>
+                                    )}
+                                </>
                             ) : (
                                 <div style={{
                                     padding: '2rem',
